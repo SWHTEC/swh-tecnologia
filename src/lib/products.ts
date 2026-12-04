@@ -29,7 +29,7 @@ export const products: Product[] = [
   },
   {
     sku: "WEA-SW1P4L",
-    name: "Firewall Mini-ITX Industrial",
+    name: "Appliance Firewall WEA-SW1P4L",
     category: "firewall",
     tier: "PMEs",
     format: "Mini-ITX Industrial",
@@ -50,7 +50,7 @@ export const products: Product[] = [
   },
   {
     sku: "WEA-ROJ414L",
-    name: "Firewall Rackmount 4 Portas",
+    name: "Appliance Firewall WEA-ROJ414L",
     category: "firewall",
     tier: "Médio Porte",
     format: "Rack 1U",
@@ -66,7 +66,7 @@ export const products: Product[] = [
   },
   {
     sku: "WEA-ROJ416L",
-    name: "Firewall Rackmount 6 Portas",
+    name: "Appliance Firewall WEA-ROJ416L",
     category: "firewall",
     tier: "Médio Porte",
     format: "Rack 1U",
@@ -81,8 +81,40 @@ export const products: Product[] = [
     applications: ["Firewall Corporativo", "VPN", "QoS"],
   },
   {
+    sku: "WEA-GTJ644L",
+    name: "Appliance Firewall WEA-GTJ644L",
+    category: "firewall",
+    tier: "Médio Porte",
+    format: "Rack 1U",
+    image: "wea-gtj644l.jpg",
+    highlights: ["Intel® Celeron J6412 2.0 Ghz up to 2.6 Ghz", "4 x Intel® I226 2.5 Gigabit Ethernet", "Suporte AES-NI"],
+    specs: [
+      { label: "Processador", value: "Intel® Celeron J6412 2.0 Ghz up to 2.7 Ghz" },
+      { label: "Interfaces/comunicação", value: "4 x Intel I226 2.5 Gigabit Ethernet; 1 x Porta COM" },
+      { label: "Memória", value: "1 x SODIMM DDR4 2400 MHz, max 32 GB" },
+      { label: "Formato", value: "Rackmount 1U" },
+    ],
+    applications: ["Firewall Corporativo", "VPN", "IDS/IPS", "Multi-WAN"],
+  },
+  {
+    sku: "WEA-GTJ646L",
+    name: "Appliance Firewall WEA-GTJ646L",
+    category: "firewall",
+    tier: "Médio Porte",
+    format: "Rack 1U",
+    image: "wea-gtj646l.jpg",
+    highlights: ["Intel® Celeron J6412 2.0 Ghz up to 2.7 Ghz", "6 x Intel® I226 2.5 Gigabit Ethernet", "Suporte AES-NI"],
+    specs: [
+      { label: "Processador", value: "Intel® Celeron J6412 2.0 Ghz up to 2.7 Ghz" },
+      { label: "Interfaces/comunicação", value: "6 x Intel I226 2.5 Gigabit Ethernet; 1 x Porta COM" },
+      { label: "Memória", value: "1 x SODIMM DDR4 2400 MHz, max 32 GB" },
+      { label: "Formato", value: "Rackmount 1U" },
+    ],
+    applications: ["Firewall Corporativo", "VPN", "IDS/IPS", "Multi-WAN"],
+  },
+  {
     sku: "WEA-B75A6L",
-    name: "Firewall Enterprise SFP",
+    name: "Appliance Firewall WEA-B75A6L",
     category: "firewall",
     tier: "Enterprise",
     format: "Rack 1U",
@@ -98,7 +130,7 @@ export const products: Product[] = [
   },
   {
     sku: "WEA-AT1581N",
-    name: "Firewall High-Density 8 Portas",
+    name: "Appliance Firewall WEA-AT1581N",
     category: "firewall",
     tier: "Enterprise",
     format: "Rack 1U",
@@ -114,7 +146,7 @@ export const products: Product[] = [
   },
   {
     sku: "WEA-F592JE",
-    name: "Plataforma Enterprise Plus",
+    name: "Appliance Firewall WEA-F592JE",
     category: "firewall",
     tier: "Enterprise Plus",
     format: "Rack 1U",
@@ -130,7 +162,7 @@ export const products: Product[] = [
   },
   {
     sku: "WEA-AT1781",
-    name: "Firewall Alta Performance",
+    name: "Appliance Firewall WEA-AT1781N",
     category: "firewall",
     tier: "Alta Performance",
     format: "Rack 1U",
@@ -147,7 +179,7 @@ export const products: Product[] = [
   },
   {
     sku: "WEA-ATC236",
-    name: "Firewall Missão Crítica Xeon",
+    name: "Appliance Firewall WEA-ATC236",
     category: "firewall",
     tier: "Missão Crítica",
     format: "Rack 1U",
@@ -163,7 +195,7 @@ export const products: Product[] = [
   },
   {
     sku: "WEA-F594JE",
-    name: "Appliance PABX-IP 1U",
+    name: "Appliance Firewall WEA-F594JE",
     category: "pabx",
     tier: "Corporativo",
     format: "Rack 1U",

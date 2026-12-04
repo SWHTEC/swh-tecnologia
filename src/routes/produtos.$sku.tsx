@@ -14,6 +14,8 @@ import weaEpj414l from "@/assets/wea-epj414l.jpg";
 import weaSw1p4l from "@/assets/wea-sw1p4l.jpg";
 import weaRoj414l from "@/assets/wea-roj414l.jpg";
 import weaRoj416l from "@/assets/wea-roj416l.jpg";
+import weaGtj644l from "@/assets/wea-gtj644l.jpg";
+import weaGtj646l from "@/assets/wea-gtj646l.jpg";
 import weaB75a6l from "@/assets/wea-b75a6l.jpg";
 import weaAt1581n from "@/assets/wea-at1581n.jpg";
 import weaF592je from "@/assets/wea-f592je.jpg";
@@ -32,6 +34,10 @@ import weaRoj414l1 from "@/assets/wea-roj414l-1.jpg";
 import weaRoj414l2 from "@/assets/wea-roj414l-2.jpg";
 import weaRoj416l1 from "@/assets/wea-roj416l-1.jpg";
 import weaRoj416l2 from "@/assets/wea-roj416l-2.jpg";
+import weaGtj644l1 from "@/assets/wea-gtj644l-1.jpg";
+import weaGtj644l2 from "@/assets/wea-gtj644l-2.jpg";
+import weaGtj646l1 from "@/assets/wea-gtj646l-1.jpg";
+import weaGtj646l2 from "@/assets/wea-gtj646l-2.jpg";
 import weaB75a6l1 from "@/assets/wea-b75a6l-1.jpg";
 import weaB75a6l2 from "@/assets/wea-b75a6l-2.jpg";
 import weaB75a6l3 from "@/assets/wea-b75a6l-3.jpg";
@@ -58,6 +64,8 @@ const productImagesMap: Record<string, string> = {
   "wea-sw1p4l.jpg": weaSw1p4l,
   "wea-roj414l.jpg": weaRoj414l,
   "wea-roj416l.jpg": weaRoj416l,
+  "wea-gtj644l.jpg": weaGtj644l,
+  "wea-gtj646l.jpg": weaGtj646l,
   "wea-b75a6l.jpg": weaB75a6l,
   "wea-at1581n.jpg": weaAt1581n,
   "wea-f592je.jpg": weaF592je,
@@ -76,6 +84,10 @@ const productImagesMap: Record<string, string> = {
   "wea-roj414l-2.jpg": weaRoj414l2,
   "wea-roj416l-1.jpg": weaRoj416l1,
   "wea-roj416l-2.jpg": weaRoj416l2,
+  "wea-gtj644l-1.jpg": weaGtj644l1,
+  "wea-gtj644l-2.jpg": weaGtj644l2,
+  "wea-gtj646l-1.jpg": weaGtj646l1,
+  "wea-gtj646l-2.jpg": weaGtj646l2,
   "wea-b75a6l-1.jpg": weaB75a6l1,
   "wea-b75a6l-2.jpg": weaB75a6l2,
   "wea-b75a6l-3.jpg": weaB75a6l3,
@@ -103,6 +115,8 @@ const skuImageFiles: Record<string, string[]> = {
   "WEA-SW1P4L": ["wea-sw1p4l.jpg", "wea-sw1p4l-1.jpg", "wea-sw1p4l-2.jpg"],
   "WEA-ROJ414L": ["wea-roj414l.jpg", "wea-roj414l-1.jpg", "wea-roj414l-2.jpg"],
   "WEA-ROJ416L": ["wea-roj416l.jpg", "wea-roj416l-1.jpg", "wea-roj416l-2.jpg"],
+  "WEA-GTJ644L": ["wea-gtj644l.jpg", "wea-gtj644l-1.jpg", "wea-gtj644l-2.jpg"],
+  "WEA-GTJ646L": ["wea-gtj646l.jpg", "wea-gtj646l-1.jpg", "wea-gtj646l-2.jpg"],
   "WEA-B75A6L": ["wea-b75a6l.jpg", "wea-b75a6l-1.jpg", "wea-b75a6l-2.jpg", "wea-b75a6l-3.jpg"],
   "WEA-AT1581N": ["wea-at1581n.jpg", "wea-at1581n-1.jpg", "wea-at1581n-2.jpg"],
   "WEA-F592JE": ["wea-f592je.jpg", "wea-f592je-1.jpg", "wea-f592je-2.jpg"],

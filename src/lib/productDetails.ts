@@ -115,7 +115,7 @@ Firewall - Proteção contra ataques e fácil gerenciamento de regras via browse
   // ─── FIREWALL 2: WEA-SW1P4L ──────────────────────────────────────────────
   "WEA-SW1P4L": {
     sku: "WEA-SW1P4L",
-    name: "Firewall Mini-ITX Industrial",
+    name: "Appliance Firewall WEA-SW1P4L",
     category: "Firewall",
     categoryLabel: "Firewall · Mini-ITX Industrial",
     tier: "PMEs",
@@ -179,7 +179,7 @@ Firewall - Proteção contra ataques e fácil gerenciamento de regras via browse
   // ─── FIREWALL 3: WEA-ROJ414L ─────────────────────────────────────────────
   "WEA-ROJ414L": {
     sku: "WEA-ROJ414L",
-    name: "Firewall Rackmount 4 Portas",
+    name: "Appliance Firewall WEA-ROJ414L",
     category: "Firewall",
     categoryLabel: "Firewall · Rack 1U",
     tier: "Médio Porte",
@@ -241,7 +241,7 @@ Firewall - Proteção contra ataques e fácil gerenciamento de regras via browse
   // ─── FIREWALL 4: WEA-ROJ416L ─────────────────────────────────────────────
   "WEA-ROJ416L": {
     sku: "WEA-ROJ416L",
-    name: "Firewall Rackmount 6 Portas",
+    name: "Appliance Firewall WEA-ROJ416L",
     category: "Firewall",
     categoryLabel: "Firewall · Rack 1U",
     tier: "Médio Porte",
@@ -299,10 +299,168 @@ Firewall - Proteção contra ataques e fácil gerenciamento de regras via browse
     ],
   },
 
+  // ─── FIREWALL GTJ644L / GTJ646L ──────────────────────────────────────────
+  "WEA-GTJ644L": {
+    sku: "WEA-GTJ644L",
+    name: "Appliance Firewall WEA-GTJ644L",
+    category: "Firewall",
+    categoryLabel: "Firewall · Rack 1U",
+    tier: "Médio Porte",
+    format: "Rack 1U",
+    shortDescription:
+      "Appliance para Firewall, Processador Intel® Celeron J6412 2.0 Ghz up to 2.7 Ghz com Suporte AES-NI, 4 x Intel® I226 2.5 Gigabit Ethernet, Gabinete Rackmount de 1U, Saída de Vídeo VGA.",
+    fullDescription: `Appliance para Firewall, Processador Intel® Celeron J6412 2.0 Ghz up to 2.7 Ghz com Suporte AES-NI, 4 x Intel® I226 2.5 Gigabit Ethernet, Gabinete Rackmount de 1U, Saída de Vídeo VGA.
+
+Compatível com distribuições gratuitas de Firewall baseado em FreeBSD, Pfsense, Opnsense, CentOS, entre outras distribuições em Linux, sendo muitas destas com nível de segurança superior as soluções pagas, é a solução ideal para empresas de médio porte.
+
+O Appliance para Firewall pfSense é a escolha ideal para quem busca uma solução de segurança de rede poderosa, acessível e sem complicações. Ele pode ser facilmente configurado como firewall, roteador LAN/WAN, appliance VPN, servidor DHCP, servidor DNS e sistema IDS/IPS — tudo isso com suporte a pacotes adicionais que ampliam ainda mais suas funcionalidades.
+
+Com o software pfSense já pré-instalado, você conta com uma solução completa, livre de contratos anuais, taxas de licenciamento ou limitações de uso. É alto desempenho, flexibilidade e segurança em um único equipamento, pronto para atender às demandas da sua rede com eficiência e confiabilidade.
+
+Compacto, de baixo consumo energético e desenvolvido para oferecer longa vida útil, este appliance combina inovação e economia, sendo ideal para empresas que querem elevar a proteção de seus dados sem comprometer o orçamento.
+
+- Firewall - Proteção contra ataques e fácil gerenciamento de regras via browser;
+- IDS/IPS - Detecção e prevenção de intruso na rede;
+- Monitoramnto Web Filter Controle de navegação web de forma autenticada ou transparente;
+- Controle do consumo de banda e priorização de serviços essenciais da rede;
+- Conectividade – DNS, DHCP, roteamento;
+- Monitoramento de tráfego na rede;
+- Controle de banda;
+- Regras de acessos por horário;
+- Proteção para colaboradores externos (home-office);
+- VPN – Virtual Private Network - IPsec, OpenVPN, L2TP;
+- Multi-link;
+- Loadbalance, FailOver - Balanceamento dos links de Internet no mesmo servidor;
+- QOS - Serviço que permite limitar a banda de internet de toda a rede ou por IP;
+- DNS Dinamico;
+- Captive Portal - Login seguro para acesso a rede Wifi de dispositivos móveis e usuários visitantes;
+- Servidor DNS;
+- Integração LDAP, Active Directory;
+- TCP, UDP, TCP/UDP, ICMP, ESP, AH, GRE, IGMP, entre outros;
+- HA - Alta disponibilidade em caso de falha de hardware;
+- Envio de notificações por E-mail.`,
+    highlights: [
+      { icon: Cpu, label: "Processador", value: "Intel® Celeron J6412 2.0 Ghz up to 2.7 Ghz" },
+      { icon: Network, label: "Interfaces", value: "4 x Intel® I226 2.5 Gigabit Ethernet" },
+      { icon: Key, label: "Segurança", value: "Suporte AES-NI" },
+    ],
+    badges: [
+      { label: "pfSense", color: "bg-blue-600", textColor: "text-white" },
+      { label: "OPNsense Ready", color: "bg-orange-500", textColor: "text-white" },
+      { label: "Rack 1U", color: "bg-slate-700", textColor: "text-white" },
+      { label: "AES-NI", color: "bg-violet-600", textColor: "text-white" },
+      { label: "2.5GbE", color: "bg-cyan-600", textColor: "text-white" },
+      { label: "Industrial Grade", color: "bg-amber-600", textColor: "text-white" },
+    ],
+    techSpecs: [
+      { label: "CPU", value: "Intel® Celeron J6412 2.0 Ghz up to 2.7 Ghz" },
+      { label: "Saída de Vídeo", value: "VGA" },
+      { label: "Memória", value: "1 x SODIMM DDR4 2400 MHz, max 32 GB" },
+      { label: "Interfaces/comunicação", value: "4 x Intel I226 2.5 Gigabit Ethernet; 1 x Porta COM" },
+      { label: "Armazenamento", value: "1 x SATA III, 1 x MSATA" },
+      { label: "Slot de Expansão", value: "1 x Mini PCIe para Wifi" },
+      { label: "USB", value: "2 x USB 3.1" },
+      { label: "Porta COM", value: "1 x COM RJ45" },
+      { label: "Fonte de alimentação", value: "Interno (Externo como opcional)" },
+      { label: "Consumo de energia", value: "Ocioso 5,16~5,52 e Pico máximo 8,40 Watts" },
+      { label: "Dimensões (A x L x P)", value: "44 x 430 x 250 mm" },
+      { label: "Peso", value: "3,7 Kg" },
+    ],
+    differentials: [
+      "Fabricação própria e empresa pioneira no segmento.",
+      "Nossos Appliances são fabricados com placa industrial para a utilização específica de Firewall com capacitores de qualidade superior, sem conexão de placas por PCI e risco zero de mau contato nas interfaces.",
+      "Trabalhamos com prazo de entrega imediato e mantemos em estoque peças de reposição.",
+      "Baixo custo de aquisição.",
+      "Fácil gerenciamento via browser.",
+      "Solução completa de firewall sem necessidade de licenciamento.",
+      "Entregamos para todo o pais e trabalhamos somente com transportadoras credenciadas tornando o processo de transporte muito mais seguro e ágil.",
+    ],
+    downloads: [],
+    officialUrl: "https://www.swh.net.br/firewall/appliance-firewall-pfsense-WEA-GTJ644L.shtm",
+  },
+  "WEA-GTJ646L": {
+    sku: "WEA-GTJ646L",
+    name: "Appliance Firewall WEA-GTJ646L",
+    category: "Firewall",
+    categoryLabel: "Firewall · Rack 1U",
+    tier: "Médio Porte",
+    format: "Rack 1U",
+    shortDescription:
+      "Appliance para Firewall, Processador Intel® Celeron J6412 2.0 Ghz up to 2.7 Ghz com Suporte AES-NI, 6 x Intel® I226 2.5 Gigabit Ethernet, Gabinete Rackmount de 1U, Saída de Vídeo VGA.",
+    fullDescription: `Appliance para Firewall, Processador Intel® Celeron J6412 2.0 Ghz up to 2.7 Ghz com Suporte AES-NI, 6 x Intel® I226 2.5 Gigabit Ethernet, Gabinete Rackmount de 1U, Saída de Vídeo VGA.
+
+Compatível com distribuições gratuitas de Firewall baseado em FreeBSD, Pfsense, Opnsense, CentOS, entre outras distribuições em Linux, sendo muitas destas com nível de segurança superior as soluções pagas, é a solução ideal para empresas de médio porte.
+
+O Appliance para Firewall pfSense é a escolha ideal para quem busca uma solução de segurança de rede poderosa, acessível e sem complicações. Ele pode ser facilmente configurado como firewall, roteador LAN/WAN, appliance VPN, servidor DHCP, servidor DNS e sistema IDS/IPS — tudo isso com suporte a pacotes adicionais que ampliam ainda mais suas funcionalidades.
+
+Com o software pfSense já pré-instalado, você conta com uma solução completa, livre de contratos anuais, taxas de licenciamento ou limitações de uso. É alto desempenho, flexibilidade e segurança em um único equipamento, pronto para atender às demandas da sua rede com eficiência e confiabilidade.
+
+Compacto, de baixo consumo energético e desenvolvido para oferecer longa vida útil, este appliance combina inovação e economia, sendo ideal para empresas que querem elevar a proteção de seus dados sem comprometer o orçamento.
+
+- Firewall - Proteção contra ataques e fácil gerenciamento de regras via browser;
+- IDS/IPS - Detecção e prevenção de intruso na rede;
+- Monitoramnto Web Filter Controle de navegação web de forma autenticada ou transparente;
+- Controle do consumo de banda e priorização de serviços essenciais da rede;
+- Conectividade – DNS, DHCP, roteamento;
+- Monitoramento de tráfego na rede;
+- Controle de banda;
+- Regras de acessos por horário;
+- Proteção para colaboradores externos (home-office);
+- VPN – Virtual Private Network - IPsec, OpenVPN, L2TP;
+- Multi-link;
+- Loadbalance, FailOver - Balanceamento dos links de Internet no mesmo servidor;
+- QOS - Serviço que permite limitar a banda de internet de toda a rede ou por IP;
+- DNS Dinamico;
+- Captive Portal - Login seguro para acesso a rede Wifi de dispositivos móveis e usuários visitantes;
+- Servidor DNS;
+- Integração LDAP, Active Directory;
+- TCP, UDP, TCP/UDP, ICMP, ESP, AH, GRE, IGMP, entre outros;
+- HA - Alta disponibilidade em caso de falha de hardware;
+- Envio de notificações por E-mail.`,
+    highlights: [
+      { icon: Cpu, label: "Processador", value: "Intel® Celeron J6412 2.0 Ghz up to 2.7 Ghz" },
+      { icon: Network, label: "Interfaces", value: "6 x Intel® I226 2.5 Gigabit Ethernet" },
+      { icon: Key, label: "Segurança", value: "Suporte AES-NI" },
+    ],
+    badges: [
+      { label: "pfSense", color: "bg-blue-600", textColor: "text-white" },
+      { label: "OPNsense Ready", color: "bg-orange-500", textColor: "text-white" },
+      { label: "Rack 1U", color: "bg-slate-700", textColor: "text-white" },
+      { label: "AES-NI", color: "bg-violet-600", textColor: "text-white" },
+      { label: "2.5GbE", color: "bg-cyan-600", textColor: "text-white" },
+      { label: "Industrial Grade", color: "bg-amber-600", textColor: "text-white" },
+    ],
+    techSpecs: [
+      { label: "CPU", value: "Intel® Celeron J6412 2.0 Ghz up to 2.7 Ghz" },
+      { label: "Saída de Vídeo", value: "VGA" },
+      { label: "Memória", value: "1 x SODIMM DDR4 2400 MHz, max 32 GB" },
+      { label: "Interfaces", value: "6 x Intel I226 2.5 Gigabit Ethernet" },
+      { label: "Porta COM", value: "1 x COM RJ45" },
+      { label: "Armazenamento", value: "1 x SATA III, 1 x MSATA" },
+      { label: "Slot de Expansão", value: "1 x Mini PCIe para Wifi" },
+      { label: "USB", value: "2 x USB 2.0" },
+      { label: "Fonte de alimentação", value: "Interno" },
+      { label: "Consumo de energia", value: "Ocioso 5,16~5,52 e Pico máximo 8,40 Watts" },
+      { label: "Dimensões (A x L x P)", value: "44 x 430 x 250 mm" },
+      { label: "Peso", value: "3,7 Kg" },
+    ],
+    differentials: [
+      "Fabricação própria e empresa pioneira no segmento.",
+      "Nossos Appliances são fabricados com placa industrial para a utilização específica de Firewall com capacitores de qualidade superior, sem conexão de placas por PCI e risco zero de mau contato nas interfaces.",
+      "Trabalhamos com prazo de entrega imediato e mantemos em estoque peças de reposição.",
+      "Baixo custo de aquisição.",
+      "Fácil gerenciamento via browser.",
+      "Solução completa de firewall sem necessidade de licenciamento.",
+      "Entregamos para todo o pais e trabalhamos somente com transportadoras credenciadas tornando o processo de transporte muito mais seguro e ágil.",
+    ],
+    downloads: [],
+    officialUrl: "https://www.swh.net.br/firewall/appliance-firewall-pfsense-WEA-GTJ646L.shtm",
+  },
+
   // ─── FIREWALL 5: WEA-B75A6L ──────────────────────────────────────────────
   "WEA-B75A6L": {
     sku: "WEA-B75A6L",
-    name: "Firewall Enterprise SFP",
+    name: "Appliance Firewall WEA-B75A6L",
     category: "Firewall",
     categoryLabel: "Firewall · Rack 1U",
     tier: "Enterprise",
@@ -368,7 +526,7 @@ Firewall - Proteção contra ataques e fácil gerenciamento de regras via browse
   // ─── FIREWALL 6: WEA-AT1581N ─────────────────────────────────────────────
   "WEA-AT1581N": {
     sku: "WEA-AT1581N",
-    name: "Firewall High-Density 8 Portas",
+    name: "Appliance Firewall WEA-AT1581N",
     category: "Firewall",
     categoryLabel: "Firewall · Rack 1U",
     tier: "Enterprise",
@@ -431,7 +589,7 @@ Firewall - Proteção contra ataques e fácil gerenciamento de regras via browse
   // ─── FIREWALL 7: WEA-F592JE ──────────────────────────────────────────────
   "WEA-F592JE": {
     sku: "WEA-F592JE",
-    name: "Plataforma Enterprise Plus",
+    name: "Appliance Firewall WEA-F592JE",
     category: "Firewall",
     categoryLabel: "Firewall · Rack 1U",
     tier: "Enterprise Plus",
@@ -499,7 +657,7 @@ Firewall - Proteção contra ataques e fácil gerenciamento de regras via browse
   // ─── FIREWALL 8: WEA-AT1781 ──────────────────────────────────────────────
   "WEA-AT1781": {
     sku: "WEA-AT1781",
-    name: "Firewall Alta Performance",
+    name: "Appliance Firewall WEA-AT1781N",
     category: "Firewall",
     categoryLabel: "Firewall · Rack 1U",
     tier: "Alta Performance",
@@ -566,7 +724,7 @@ Firewall - Proteção contra ataques e fácil gerenciamento de regras via browse
   // ─── FIREWALL 9: WEA-ATC236 ──────────────────────────────────────────────
   "WEA-ATC236": {
     sku: "WEA-ATC236",
-    name: "Firewall Missão Crítica Xeon",
+    name: "Appliance Firewall WEA-ATC236",
     category: "Firewall",
     categoryLabel: "Firewall · Rack 1U",
     tier: "Missão Crítica",
@@ -766,7 +924,7 @@ Possui gabinete fanless em alumínio totalmente fechado e sem partes móveis.`,
   // ─── PABX-IP 1: WEA-F594JE ───────────────────────────────────────────────
   "WEA-F594JE": {
     sku: "WEA-F594JE",
-    name: "Appliance PABX-IP 1U",
+    name: "Appliance Firewall WEA-F594JE",
     category: "PABX-IP",
     categoryLabel: "PABX-IP · Rack 1U",
     tier: "Corporativo",

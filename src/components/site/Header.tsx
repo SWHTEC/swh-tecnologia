@@ -31,7 +31,6 @@ export function Header() {
           <div className="flex flex-wrap gap-x-6 gap-y-1">
             <span>Desde 1999</span>
             <span className="hidden sm:inline">Fabricação Nacional</span>
-            <span className="text-[color:var(--accent-orange)]">Suporte Técnico Especializado</span>
           </div>
           <div className="hidden md:flex gap-4">
             <a href="mailto:comercial@swh.net.br" className="hover:text-[color:var(--accent-orange)] transition-colors">

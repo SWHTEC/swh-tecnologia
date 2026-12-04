@@ -3,6 +3,7 @@ export const productSlugsBySku: Record<string, string> = {
   "WEA-SW1P4L": "appliance-firewall-pfsense-WEA-SW1P4L",
   "WEA-ROJ414L": "appliance-firewall-pfsense-WEA-ROJ414L",
   "WEA-ROJ416L": "appliance-firewall-pfsense-WEA-ROJ416L",
+  "WEA-GTJ644L": "appliance-firewall-pfsense-WEA-GTJ644L",
   "WEA-GTJ646L": "appliance-firewall-pfsense-WEA-GTJ646L",
   "WEA-AT1581N": "appliance-firewall-pfsense-WEA-AT1581N",
   "WEA-F592JE": "appliance-firewall-pfsense-WEA-F592JE",

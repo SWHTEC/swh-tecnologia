@@ -54,7 +54,7 @@ export function Footer() {
           {/* Column 1: Brand & Info */}
           <div className="space-y-6">
             <div className="flex items-center gap-3">
-              <img src="/logo-rodape.png" alt="SWH Logo" style={{ height: "calc(var(--spacing) * 8)" }} className="w-auto object-contain" />
+              <img src="/logo-rodape.png" alt="SWH Logo" style={{ height: "calc(var(--spacing) * 12)" }} className="w-auto object-contain" />
             </div>
             <p className="text-sm text-slate-400 leading-relaxed pr-4">
               Soluções computacionais robustas para segurança, comunicação e infraestruturas industriais. Tecnologia nacional com padrão internacional desde 1999.

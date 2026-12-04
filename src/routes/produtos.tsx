@@ -10,6 +10,8 @@ import weaEpj414l from "@/assets/wea-epj414l.jpg";
 import weaSw1p4l from "@/assets/wea-sw1p4l.jpg";
 import weaRoj414l from "@/assets/wea-roj414l.jpg";
 import weaRoj416l from "@/assets/wea-roj416l.jpg";
+import weaGtj644l from "@/assets/wea-gtj644l.jpg";
+import weaGtj646l from "@/assets/wea-gtj646l.jpg";
 import weaB75a6l from "@/assets/wea-b75a6l.jpg";
 import weaAt1581n from "@/assets/wea-at1581n.jpg";
 import weaF592je from "@/assets/wea-f592je.jpg";
@@ -27,6 +29,8 @@ const productImages: Record<string, string> = {
   "wea-sw1p4l.jpg": weaSw1p4l,
   "wea-roj414l.jpg": weaRoj414l,
   "wea-roj416l.jpg": weaRoj416l,
+  "wea-gtj644l.jpg": weaGtj644l,
+  "wea-gtj646l.jpg": weaGtj646l,
   "wea-b75a6l.jpg": weaB75a6l,
   "wea-at1581n.jpg": weaAt1581n,
   "wea-f592je.jpg": weaF592je,
