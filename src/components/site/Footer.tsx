@@ -31,12 +31,14 @@ export function Footer() {
           Nossa equipe de engenharia está pronta para desenvolver plataformas computacionais OEM sob medida para sua operação.
         </p>
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-          <Link
-            to="/contato"
+          <a
+            href={WHATSAPP_URL}
+            target="_blank"
+            rel="noopener noreferrer"
             className="bg-white text-[#0066cc] px-8 py-3.5 text-sm font-bold tracking-wider hover:bg-gray-100 transition-colors uppercase"
           >
             Falar com um especialista
-          </Link>
+          </a>
           <a
             href={WHATSAPP_URL}
             target="_blank"
