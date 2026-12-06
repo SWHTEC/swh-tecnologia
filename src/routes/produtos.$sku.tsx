@@ -140,6 +140,10 @@ export const Route = createFileRoute("/produtos/$sku")({
     const sku = getProductSku(params.sku);
     const canonicalSlug = getProductSlug(sku);
 
+    if (sku === "WEA-EPJ414L") {
+      throw redirect({ to: "/produtos" });
+    }
+
     if (params.sku !== canonicalSlug) {
       throw redirect({
         to: "/produtos/$sku",

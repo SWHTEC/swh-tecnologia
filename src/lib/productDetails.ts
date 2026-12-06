@@ -1,5 +1,12 @@
 import { Cpu, Network, Key, HardDrive, Server, Layers, Shield, Zap, Radio } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
+import applianceWeaAt1581nPdf from "@/assets/pdf/Appliance-WEA-AT1581N.pdf";
+import applianceWeaB75a6lPdf from "@/assets/pdf/Appliance-WEA-B75A6L.pdf";
+import applianceWeaEpj414lPdf from "@/assets/pdf/Appliance-WEA-EPJ414L.pdf";
+import applianceWeaF592jePdf from "@/assets/pdf/Appliance-WEA-F592JE.pdf";
+import applianceWeaRoj414lPdf from "@/assets/pdf/Appliance-WEA-ROJ414L.pdf";
+import applianceWeaRoj416lPdf from "@/assets/pdf/Appliance-WEA-ROJ416L.pdf";
+import applianceWeaSw1p4lPdf from "@/assets/pdf/Appliance-WEA-SW1P4L.pdf";
 
 export type ProductHighlight = {
   icon: LucideIcon;
@@ -100,14 +107,7 @@ Firewall - Proteção contra ataques e fácil gerenciamento de regras via browse
       "Entregamos para todo o país e trabalhamos somente com transportadoras credenciadas tornando o processo de transporte muito mais seguro e ágil.",
     ],
     downloads: [
-      { name: "Datasheet WEA-EPJ414L (PT-BR)", url: "#", icon: "📄" },
-      { name: "Datasheet WEA-EPJ414L (EN)", url: "#", icon: "📄" },
-      { name: "Manual de Instalação Rápida", url: "#", icon: "📋" },
-      { name: "Guia pfSense Plus - Primeiros Passos", url: "#", icon: "🛡️" },
-      { name: "Guia OPNsense - Configuração Inicial", url: "#", icon: "🛡️" },
-      { name: "Certificado CE / FCC / RoHS", url: "#", icon: "📜" },
-      { name: "Homologação Anatel", url: "#", icon: "📜" },
-      { name: "Arquivo STEP/IGES (3D)", url: "#", icon: "📐" },
+      { name: "Appliance-WEA-EPJ414L.pdf", url: applianceWeaEpj414lPdf, icon: "📄" },
     ],
     officialUrl: "https://www.swh.net.br/firewall/appliance-firewall-pfsense-WEA-EPJ414L.shtm",
   },
@@ -128,7 +128,26 @@ Compatível com distribuições gratuitas de Firewall baseado em FreeBSD, Pfsens
 
 O Appliance para Firewall pfSense é a escolha ideal para quem busca uma solução de segurança de rede poderosa, acessível e sem complicações. Ele pode ser facilmente configurado como firewall, roteador LAN/WAN, appliance VPN, servidor DHCP, servidor DNS e sistema IDS/IPS — tudo isso com suporte a pacotes adicionais que ampliam ainda mais suas funcionalidades. Com o software pfSense já pré-instalado, você conta com uma solução completa, livre de contratos anuais, taxas de licenciamento ou limitações de uso. É alto desempenho, flexibilidade e segurança em um único equipamento, pronto para atender às demandas da sua rede com eficiência e confiabilidade. Compacto, de baixo consumo energético e desenvolvido para oferecer longa vida útil, este appliance combina inovação e economia, sendo ideal para empresas que querem elevar a proteção de seus dados sem comprometer o orçamento.
 
-Firewall - Proteção contra ataques e fácil gerenciamento de regras via browser; IDS/IPS - Detecção e prevenção de intruso na rede; Monitoramento Web Filter Controle de navegação web de forma autenticada ou transparente; Controle do consumo de banda e priorização de serviços essenciais da rede; Conectividade – DNS, DHCP, roteamento; Monitoramento de tráfego na rede; Controle de banda; Regras de acessos por horário; Proteção para colaboradores externos (home-office); VPN – Virtual Private Network - IPsec, OpenVPN, L2TP; Multi-link; Loadbalance, FailOver - Balanceamento dos links de Internet no mesmo servidor; QOS - Serviço que permite limitar a banda de internet de toda a rede ou por IP; DNS Dinâmico; Captive Portal - Login seguro para acesso a rede Wifi de dispositivos móveis e usuários visitantes; Servidor DNS; Integração LDAP, Active Directory; TCP, UDP, TCP/UDP, ICMP, ESP, AH, GRE, IGMP, entre outros; HA - Alta disponibilidade em caso de falha de hardware; Envio de notificações por E-mail.`,
+Firewall - Proteção contra ataques e fácil gerenciamento de regras via browser;
+IDS/IPS - Detecção e prevenção de intruso na rede;
+Monitoramnto Web Filter Controle de navegação web de forma autenticada ou transparente;
+Controle do consumo de banda e priorização de serviços essenciais da rede;
+Conectividade – DNS, DHCP, roteamento
+Monitoramento de tráfego na rede
+Controle de banda
+Regras de acessos por horário;
+Proteção para colaboradores externos (home-office);
+VPN – Virtual Private Network - IPsec, OpenVPN, L2TP
+Multi-link
+Loadbalance, FailOver - Balanceamento dos links de Internet no mesmo servidor.
+QOS - Serviço que permite limitar a banda de internet de toda a rede ou por IP
+DNS Dinamico
+Captive Portal - Login seguro para acesso a rede Wifi de dispositivos móveis e usuários visitantes;
+Servidor DNS
+Integração LDAP, Active Directory;
+TCP, UDP, TCP/UDP, ICMP, ESP, AH, GRE, IGMP, entre outros;
+HA - Alta disponibilidade em caso de falha de hardware;
+Envio de notificações por E-mail;`,
     highlights: [
       { icon: Cpu, label: "Processador", value: "Intel® Celeron J4125 2.0 Ghz up to 2.7 Ghz" },
       { icon: Network, label: "Interfaces", value: "4 x Intel® I226 2.5 Gigabit Ethernet" },
@@ -168,11 +187,7 @@ Firewall - Proteção contra ataques e fácil gerenciamento de regras via browse
       "Entregamos para todo o país e trabalhamos somente com transportadoras credenciadas tornando o processo de transporte muito mais seguro e ágil.",
     ],
     downloads: [
-      { name: "Datasheet WEA-SW1P4L (PT-BR)", url: "#", icon: "📄" },
-      { name: "Manual de Instalação", url: "#", icon: "📋" },
-      { name: "Guia pfSense Plus", url: "#", icon: "🛡️" },
-      { name: "Guia OPNsense", url: "#", icon: "🛡️" },
-      { name: "Certificações CE / FCC / RoHS", url: "#", icon: "📜" },
+      { name: "Appliance-WEA-SW1P4L.pdf", url: applianceWeaSw1p4lPdf, icon: "📄" },
     ],
   },
 
@@ -192,7 +207,26 @@ Compatível com distribuições gratuitas de Firewall baseado em FreeBSD, Pfsens
 
 O Appliance para Firewall pfSense é a escolha ideal para quem busca uma solução de segurança de rede poderosa, acessível e sem complicações. Ele pode ser facilmente configurado como firewall, roteador LAN/WAN, appliance VPN, servidor DHCP, servidor DNS e sistema IDS/IPS — tudo isso com suporte a pacotes adicionais que ampliam ainda mais suas funcionalidades. Com o software pfSense já pré-instalado, você conta com uma solução completa, livre de contratos anuais, taxas de licenciamento ou limitações de uso. É alto desempenho, flexibilidade e segurança em um único equipamento, pronto para atender às demandas da sua rede com eficiência e confiabilidade. Compacto, de baixo consumo energético e desenvolvido para oferecer longa vida útil, este appliance combina inovação e economia, sendo ideal para empresas que querem elevar a proteção de seus dados sem comprometer o orçamento.
 
-Firewall - Proteção contra ataques e fácil gerenciamento de regras via browser; IDS/IPS - Detecção e prevenção de intruso na rede; Monitoramento Web Filter Controle de navegação web de forma autenticada ou transparente; Controle do consumo de banda e priorização de serviços essenciais da rede; Conectividade – DNS, DHCP, roteamento; Monitoramento de tráfego na rede; Controle de banda; Regras de acessos por horário; Proteção para colaboradores externos (home-office); VPN – Virtual Private Network - IPsec, OpenVPN, L2TP; Multi-link; Loadbalance, FailOver - Balanceamento dos links de Internet no mesmo servidor; QOS - Serviço que permite limitar a banda de internet de toda a rede ou por IP; DNS Dinâmico; Captive Portal - Login seguro para acesso a rede Wifi de dispositivos móveis e usuários visitantes; Servidor DNS; Integração LDAP, Active Directory; TCP, UDP, TCP/UDP, ICMP, ESP, AH, GRE, IGMP, entre outros; HA - Alta disponibilidade em caso de falha de hardware; Envio de notificações por E-mail.`,
+Firewall - Proteção contra ataques e fácil gerenciamento de regras via browser;
+IDS/IPS - Detecção e prevenção de intruso na rede;
+Monitoramnto Web Filter Controle de navegação web de forma autenticada ou transparente;
+Controle do consumo de banda e priorização de serviços essenciais da rede;
+Conectividade – DNS, DHCP, roteamento
+Monitoramento de tráfego na rede
+Controle de banda
+Regras de acessos por horário;
+Proteção para colaboradores externos (home-office);
+VPN – Virtual Private Network - IPsec, OpenVPN, L2TP
+Multi-link
+Loadbalance, FailOver - Balanceamento dos links de Internet no mesmo servidor.
+QOS - Serviço que permite limitar a banda de internet de toda a rede ou por IP
+DNS Dinamico
+Captive Portal - Login seguro para acesso a rede Wifi de dispositivos móveis e usuários visitantes;
+Servidor DNS
+Integração LDAP, Active Directory;
+TCP, UDP, TCP/UDP, ICMP, ESP, AH, GRE, IGMP, entre outros;
+HA - Alta disponibilidade em caso de falha de hardware;
+Envio de notificações por E-mail;`,
     highlights: [
       { icon: Cpu, label: "Processador", value: "Intel® Celeron J4125 2.0 Ghz up to 2.7 Ghz" },
       { icon: Network, label: "Interfaces", value: "4 x Intel® I225 2.5 Gigabit Ethernet" },
@@ -231,10 +265,7 @@ Firewall - Proteção contra ataques e fácil gerenciamento de regras via browse
       "Entregamos para todo o país e trabalhamos somente com transportadoras credenciadas tornando o processo de transporte muito mais seguro e ágil.",
     ],
     downloads: [
-      { name: "Datasheet WEA-ROJ414L (PT-BR)", url: "#", icon: "📄" },
-      { name: "Manual de Instalação Rack", url: "#", icon: "📋" },
-      { name: "Guia de Configuração pfSense", url: "#", icon: "🛡️" },
-      { name: "Certificações CE / FCC / RoHS", url: "#", icon: "📜" },
+      { name: "Appliance-WEA-ROJ414L.pdf", url: applianceWeaRoj414lPdf, icon: "📄" },
     ],
   },
 
@@ -254,7 +285,26 @@ Compatível com distribuições gratuitas de Firewall baseado em FreeBSD, Pfsens
 
 O Appliance para Firewall pfSense é a escolha ideal para quem busca uma solução de segurança de rede poderosa, acessível e sem complicações. Ele pode ser facilmente configurado como firewall, roteador LAN/WAN, appliance VPN, servidor DHCP, servidor DNS e sistema IDS/IPS — tudo isso com suporte a pacotes adicionais que ampliam ainda mais suas funcionalidades. Com o software pfSense já pré-instalado, você conta com uma solução completa, livre de contratos anuais, taxas de licenciamento ou limitações de uso. É alto desempenho, flexibilidade e segurança em um único equipamento, pronto para atender às demandas da sua rede com eficiência e confiabilidade. Compacto, de baixo consumo energético e desenvolvido para oferecer longa vida útil, este appliance combina inovação e economia, sendo ideal para empresas que querem elevar a proteção de seus dados sem comprometer o orçamento.
 
-Firewall - Proteção contra ataques e fácil gerenciamento de regras via browser; IDS/IPS - Detecção e prevenção de intruso na rede; Monitoramento Web Filter Controle de navegação web de forma autenticada ou transparente; Controle do consumo de banda e priorização de serviços essenciais da rede; Conectividade – DNS, DHCP, roteamento; Monitoramento de tráfego na rede; Controle de banda; Regras de acessos por horário; Proteção para colaboradores externos (home-office); VPN – Virtual Private Network - IPsec, OpenVPN, L2TP; Multi-link; Loadbalance, FailOver - Balanceamento dos links de Internet no mesmo servidor; QOS - Serviço que permite limitar a banda de internet de toda a rede ou por IP; DNS Dinâmico; Captive Portal - Login seguro para acesso a rede Wifi de dispositivos móveis e usuários visitantes; Servidor DNS; Integração LDAP, Active Directory; TCP, UDP, TCP/UDP, ICMP, ESP, AH, GRE, IGMP, entre outros; HA - Alta disponibilidade em caso de falha de hardware; Envio de notificações por E-mail.`,
+Firewall - Proteção contra ataques e fácil gerenciamento de regras via browser;
+IDS/IPS - Detecção e prevenção de intruso na rede;
+Monitoramnto Web Filter Controle de navegação web de forma autenticada ou transparente;
+Controle do consumo de banda e priorização de serviços essenciais da rede;
+Conectividade – DNS, DHCP, roteamento
+Monitoramento de tráfego na rede
+Controle de banda
+Regras de acessos por horário;
+Proteção para colaboradores externos (home-office);
+VPN – Virtual Private Network - IPsec, OpenVPN, L2TP
+Multi-link
+Loadbalance, FailOver - Balanceamento dos links de Internet no mesmo servidor.
+QOS - Serviço que permite limitar a banda de internet de toda a rede ou por IP
+DNS Dinamico
+Captive Portal - Login seguro para acesso a rede Wifi de dispositivos móveis e usuários visitantes;
+Servidor DNS
+Integração LDAP, Active Directory;
+TCP, UDP, TCP/UDP, ICMP, ESP, AH, GRE, IGMP, entre outros;
+HA - Alta disponibilidade em caso de falha de hardware;
+Envio de notificações por E-mail;`,
     highlights: [
       { icon: Cpu, label: "Processador", value: "Intel® Celeron J4125 2.0 Ghz up to 2.7 Ghz" },
       { icon: Network, label: "Interfaces", value: "6 x Intel® I225 2.5 Gigabit Ethernet" },
@@ -292,10 +342,7 @@ Firewall - Proteção contra ataques e fácil gerenciamento de regras via browse
       "Entregamos para todo o país e trabalhamos somente com transportadoras credenciadas tornando o processo de transporte muito mais seguro e ágil.",
     ],
     downloads: [
-      { name: "Datasheet WEA-ROJ416L (PT-BR)", url: "#", icon: "📄" },
-      { name: "Manual de Instalação Rack", url: "#", icon: "📋" },
-      { name: "Guia Multi-WAN pfSense", url: "#", icon: "🛡️" },
-      { name: "Certificações CE / FCC / RoHS", url: "#", icon: "📜" },
+      { name: "Appliance-WEA-ROJ416L.pdf", url: applianceWeaRoj416lPdf, icon: "📄" },
     ],
   },
 
@@ -397,26 +444,26 @@ Com o software pfSense já pré-instalado, você conta com uma solução complet
 
 Compacto, de baixo consumo energético e desenvolvido para oferecer longa vida útil, este appliance combina inovação e economia, sendo ideal para empresas que querem elevar a proteção de seus dados sem comprometer o orçamento.
 
-- Firewall - Proteção contra ataques e fácil gerenciamento de regras via browser;
-- IDS/IPS - Detecção e prevenção de intruso na rede;
-- Monitoramnto Web Filter Controle de navegação web de forma autenticada ou transparente;
-- Controle do consumo de banda e priorização de serviços essenciais da rede;
-- Conectividade – DNS, DHCP, roteamento;
-- Monitoramento de tráfego na rede;
-- Controle de banda;
-- Regras de acessos por horário;
-- Proteção para colaboradores externos (home-office);
-- VPN – Virtual Private Network - IPsec, OpenVPN, L2TP;
-- Multi-link;
-- Loadbalance, FailOver - Balanceamento dos links de Internet no mesmo servidor;
-- QOS - Serviço que permite limitar a banda de internet de toda a rede ou por IP;
-- DNS Dinamico;
-- Captive Portal - Login seguro para acesso a rede Wifi de dispositivos móveis e usuários visitantes;
-- Servidor DNS;
-- Integração LDAP, Active Directory;
-- TCP, UDP, TCP/UDP, ICMP, ESP, AH, GRE, IGMP, entre outros;
-- HA - Alta disponibilidade em caso de falha de hardware;
-- Envio de notificações por E-mail.`,
+Firewall - Proteção contra ataques e fácil gerenciamento de regras via browser;
+IDS/IPS - Detecção e prevenção de intruso na rede;
+Monitoramnto Web Filter Controle de navegação web de forma autenticada ou transparente;
+Controle do consumo de banda e priorização de serviços essenciais da rede;
+Conectividade – DNS, DHCP, roteamento
+Monitoramento de tráfego na rede
+Controle de banda
+Regras de acessos por horário;
+Proteção para colaboradores externos (home-office);
+VPN – Virtual Private Network - IPsec, OpenVPN, L2TP
+Multi-link
+Loadbalance, FailOver - Balanceamento dos links de Internet no mesmo servidor.
+QOS - Serviço que permite limitar a banda de internet de toda a rede ou por IP
+DNS Dinamico
+Captive Portal - Login seguro para acesso a rede Wifi de dispositivos móveis e usuários visitantes;
+Servidor DNS
+Integração LDAP, Active Directory;
+TCP, UDP, TCP/UDP, ICMP, ESP, AH, GRE, IGMP, entre outros;
+HA - Alta disponibilidade em caso de falha de hardware;
+Envio de notificações por E-mail;`,
     highlights: [
       { icon: Cpu, label: "Processador", value: "Intel® Celeron J6412 2.0 Ghz up to 2.7 Ghz" },
       { icon: Network, label: "Interfaces", value: "6 x Intel® I226 2.5 Gigabit Ethernet" },
@@ -471,12 +518,36 @@ Compacto, de baixo consumo energético e desenvolvido para oferecer longa vida �
 
 Compatível com distribuições gratuitas de Firewall baseado em FreeBSD, Pfsense, Opnsense, CentOS, entre outras distribuições em Linux, sendo muitas destas com nível de segurança superior as soluções pagas, é a solução ideal para empresas de médio porte.
 
-O Appliance para Firewall pfSense é a escolha ideal para quem busca uma solução de segurança de rede poderosa, acessível e sem complicações. Ele pode ser facilmente configurado como firewall, roteador LAN/WAN, appliance VPN, servidor DHCP, servidor DNS e sistema IDS/IPS — tudo isso com suporte a pacotes adicionais que ampliam ainda mais suas funcionalidades. Com o software pfSense já pré-instalado, você conta com uma solução completa, livre de contratos anuais, taxas de licenciamento ou limitações de uso. É alto desempenho, flexibilidade e segurança em um único equipamento, pronto para atender às demandas da sua rede com eficiência e confiabilidade. Compacto, de baixo consumo energético e desenvolvido para oferecer longa vida útil, este appliance combina inovação e economia, sendo ideal para empresas que querem elevar a proteção de seus dados sem comprometer o orçamento.
+O Appliance para Firewall pfSense é a escolha ideal para quem busca uma solução de segurança de rede poderosa, acessível e sem complicações. Ele pode ser facilmente configurado como firewall, roteador LAN/WAN, appliance VPN, servidor DHCP, servidor DNS e sistema IDS/IPS — tudo isso com suporte a pacotes adicionais que ampliam ainda mais suas funcionalidades.
 
-Firewall - Proteção contra ataques e fácil gerenciamento de regras via browser; IDS/IPS - Detecção e prevenção de intruso na rede; Monitoramento Web Filter Controle de navegação web de forma autenticada ou transparente; Controle do consumo de banda e priorização de serviços essenciais da rede; Conectividade – DNS, DHCP, roteamento; Monitoramento de tráfego na rede; Controle de banda; Regras de acessos por horário; Proteção para colaboradores externos (home-office); VPN – Virtual Private Network - IPsec, OpenVPN, L2TP; Multi-link; Loadbalance, FailOver - Balanceamento dos links de Internet no mesmo servidor; QOS - Serviço que permite limitar a banda de internet de toda a rede ou por IP; DNS Dinâmico; Captive Portal - Login seguro para acesso a rede Wifi de dispositivos móveis e usuários visitantes; Servidor DNS; Integração LDAP, Active Directory; TCP, UDP, TCP/UDP, ICMP, ESP, AH, GRE, IGMP, entre outros; HA - Alta disponibilidade em caso de falha de hardware; Envio de notificações por E-mail.`,
+Com o software pfSense já pré-instalado, você conta com uma solução completa, livre de contratos anuais, taxas de licenciamento ou limitações de uso. É alto desempenho, flexibilidade e segurança em um único equipamento, pronto para atender às demandas da sua rede com eficiência e confiabilidade.
+
+Compacto, de baixo consumo energético e desenvolvido para oferecer longa vida útil, este appliance combina inovação e economia, sendo ideal para empresas que querem elevar a proteção de seus dados sem comprometer o orçamento.
+
+Firewall - Proteção contra ataques e fácil gerenciamento de regras via browser;
+IDS/IPS - Detecção e prevenção de intruso na rede;
+Monitoramnto Web Filter Controle de navegação web de forma autenticada ou transparente;
+Controle do consumo de banda e priorização de serviços essenciais da rede;
+Conectividade – DNS, DHCP, roteamento
+Monitoramento de tráfego na rede
+Controle de banda
+Regras de acessos por horário;
+Proteção para colaboradores externos (home-office);
+VPN – Virtual Private Network - IPsec, OpenVPN, L2TP
+Multi-link
+Loadbalance, FailOver - Balanceamento dos links de Internet no mesmo servidor.
+QOS - Serviço que permite limitar a banda de internet de toda a rede ou por IP
+DNS Dinamico
+Captive Portal - Login seguro para acesso a rede Wifi de dispositivos móveis e usuários visitantes;
+Servidor DNS
+Integração LDAP, Active Directory;
+TCP, UDP, TCP/UDP, ICMP, ESP, AH, GRE, IGMP, entre outros;
+HA - Alta disponibilidade em caso de falha de hardware;
+Envio de notificações por E-mail;`,
     highlights: [
-      { icon: Cpu, label: "Processador", value: "Intel® Core I5" },
+      { icon: Cpu, label: "Processador", value: "Intel® B75 (Celeron/Pentium/i3/i5/i7)" },
       { icon: Network, label: "Interfaces", value: "6 x Intel® 82583V Gigabit Ethernet" },
+      { icon: Server, label: "Gabinete", value: "Rackmount de 1U dimensões 44 x 430 x 280 mm" },
       { icon: Key, label: "Segurança", value: "Suporte a AES-NI" },
     ],
     badges: [
@@ -515,11 +586,7 @@ Firewall - Proteção contra ataques e fácil gerenciamento de regras via browse
       "Entregamos para todo o país e trabalhamos somente com transportadoras credenciadas tornando o processo de transporte muito mais seguro e ágil.",
     ],
     downloads: [
-      { name: "Datasheet WEA-B75A6L (PT-BR)", url: "#", icon: "📄" },
-      { name: "Manual de Instalação", url: "#", icon: "📋" },
-      { name: "Guia de Configuração SFP", url: "#", icon: "🛡️" },
-      { name: "Guia BGP pfSense", url: "#", icon: "🛡️" },
-      { name: "Certificações CE / FCC / RoHS", url: "#", icon: "📜" },
+      { name: "Appliance-WEA-B75A6L.pdf", url: applianceWeaB75a6lPdf, icon: "📄" },
     ],
   },
 
@@ -539,7 +606,26 @@ Compatível com distribuições gratuitas de Firewall baseado em FreeBSD, Pfsens
 
 O Appliance para Firewall pfSense é a escolha ideal para quem busca uma solução de segurança de rede poderosa, acessível e sem complicações. Ele pode ser facilmente configurado como firewall, roteador LAN/WAN, appliance VPN, servidor DHCP, servidor DNS e sistema IDS/IPS — tudo isso com suporte a pacotes adicionais que ampliam ainda mais suas funcionalidades. Com o software pfSense já pré-instalado, você conta com uma solução completa, livre de contratos anuais, taxas de licenciamento ou limitações de uso. É alto desempenho, flexibilidade e segurança em um único equipamento, pronto para atender às demandas da sua rede com eficiência e confiabilidade. Compacto, de baixo consumo energético e desenvolvido para oferecer longa vida útil, este appliance combina inovação e economia, sendo ideal para empresas que querem elevar a proteção de seus dados sem comprometer o orçamento.
 
-Firewall - Proteção contra ataques e fácil gerenciamento de regras via browser; IDS/IPS - Detecção e prevenção de intruso na rede; Monitoramento Web Filter Controle de navegação web de forma autenticada ou transparente; Controle do consumo de banda e priorização de serviços essenciais da rede; Conectividade – DNS, DHCP, roteamento; Monitoramento de tráfego na rede; Controle de banda; Regras de acessos por horário; Proteção para colaboradores externos (home-office); VPN – Virtual Private Network - IPsec, OpenVPN, L2TP; Multi-link; Loadbalance, FailOver - Balanceamento dos links de Internet no mesmo servidor; QOS - Serviço que permite limitar a banda de internet de toda a rede ou por IP; DNS Dinâmico; Captive Portal - Login seguro para acesso a rede Wifi de dispositivos móveis e usuários visitantes; Servidor DNS; Integração LDAP, Active Directory; TCP, UDP, TCP/UDP, ICMP, ESP, AH, GRE, IGMP, entre outros; HA - Alta disponibilidade em caso de falha de hardware; Envio de notificações por E-mail.`,
+Firewall - Proteção contra ataques e fácil gerenciamento de regras via browser;
+IDS/IPS - Detecção e prevenção de intruso na rede;
+Monitoramnto Web Filter Controle de navegação web de forma autenticada ou transparente;
+Controle do consumo de banda e priorização de serviços essenciais da rede;
+Conectividade – DNS, DHCP, roteamento
+Monitoramento de tráfego na rede
+Controle de banda
+Regras de acessos por horário;
+Proteção para colaboradores externos (home-office);
+VPN – Virtual Private Network - IPsec, OpenVPN, L2TP
+Multi-link
+Loadbalance, FailOver - Balanceamento dos links de Internet no mesmo servidor.
+QOS - Serviço que permite limitar a banda de internet de toda a rede ou por IP
+DNS Dinamico
+Captive Portal - Login seguro para acesso a rede Wifi de dispositivos móveis e usuários visitantes;
+Servidor DNS
+Integração LDAP, Active Directory;
+TCP, UDP, TCP/UDP, ICMP, ESP, AH, GRE, IGMP, entre outros;
+HA - Alta disponibilidade em caso de falha de hardware;
+Envio de notificações por E-mail;`,
     highlights: [
       { icon: Cpu, label: "Processador", value: "Intel® Core Celeron/Pentium/I3/I5/I7" },
       { icon: Network, label: "Interfaces", value: "8 x Intel® I226 Gigabit Ethernet" },
@@ -578,11 +664,7 @@ Firewall - Proteção contra ataques e fácil gerenciamento de regras via browse
       "Entregamos para todo o país e trabalhamos somente com transportadoras credenciadas tornando o processo de transporte muito mais seguro e ágil.",
     ],
     downloads: [
-      { name: "Datasheet WEA-AT1581N (PT-BR)", url: "#", icon: "📄" },
-      { name: "Manual de Instalação", url: "#", icon: "📋" },
-      { name: "Guia de Alta Disponibilidade CARP", url: "#", icon: "🛡️" },
-      { name: "Guia SFP+ Uplinks", url: "#", icon: "🛡️" },
-      { name: "Certificações CE / FCC / RoHS", url: "#", icon: "📜" },
+      { name: "Appliance-WEA-AT1581N.pdf", url: applianceWeaAt1581nPdf, icon: "📄" },
     ],
   },
 
@@ -602,7 +684,26 @@ Compatível com distribuições gratuitas de Firewall baseado em FreeBSD, Pfsens
 
 O Appliance para Firewall pfSense é a escolha ideal para quem busca uma solução de segurança de rede poderosa, acessível e sem complicações. Ele pode ser facilmente configurado como firewall, roteador LAN/WAN, appliance VPN, servidor DHCP, servidor DNS e sistema IDS/IPS — tudo isso com suporte a pacotes adicionais que ampliam ainda mais suas funcionalidades. Com o software pfSense já pré-instalado, você conta com uma solução completa, livre de contratos anuais, taxas de licenciamento ou limitações de uso. É alto desempenho, flexibilidade e segurança em um único equipamento, pronto para atender às demandas da sua rede com eficiência e confiabilidade. Compacto, de baixo consumo energético e desenvolvido para oferecer longa vida útil, este appliance combina inovação e economia, sendo ideal para empresas que querem elevar a proteção de seus dados sem comprometer o orçamento.
 
-Firewall - Proteção contra ataques e fácil gerenciamento de regras via browser; IDS/IPS - Detecção e prevenção de intruso na rede; Monitoramento Web Filter Controle de navegação web de forma autenticada ou transparente; Controle do consumo de banda e priorização de serviços essenciais da rede; Conectividade – DNS, DHCP, roteamento; Monitoramento de tráfego na rede; Controle de banda; Regras de acessos por horário; Proteção para colaboradores externos (home-office); VPN – Virtual Private Network - IPsec, OpenVPN, L2TP; Multi-link; Loadbalance, FailOver - Balanceamento dos links de Internet no mesmo servidor; QOS - Serviço que permite limitar a banda de internet de toda a rede ou por IP; DNS Dinâmico; Captive Portal - Login seguro para acesso a rede Wifi de dispositivos móveis e usuários visitantes; Servidor DNS; Integração LDAP, Active Directory; TCP, UDP, TCP/UDP, ICMP, ESP, AH, GRE, IGMP, entre outros; HA - Alta disponibilidade em caso de falha de hardware; Envio de notificações por E-mail.`,
+Firewall - Proteção contra ataques e fácil gerenciamento de regras via browser;
+IDS/IPS - Detecção e prevenção de intruso na rede;
+Monitoramnto Web Filter Controle de navegação web de forma autenticada ou transparente;
+Controle do consumo de banda e priorização de serviços essenciais da rede;
+Conectividade – DNS, DHCP, roteamento
+Monitoramento de tráfego na rede
+Controle de banda
+Regras de acessos por horário;
+Proteção para colaboradores externos (home-office);
+VPN – Virtual Private Network - IPsec, OpenVPN, L2TP
+Multi-link
+Loadbalance, FailOver - Balanceamento dos links de Internet no mesmo servidor.
+QOS - Serviço que permite limitar a banda de internet de toda a rede ou por IP
+DNS Dinamico
+Captive Portal - Login seguro para acesso a rede Wifi de dispositivos móveis e usuários visitantes;
+Servidor DNS
+Integração LDAP, Active Directory;
+TCP, UDP, TCP/UDP, ICMP, ESP, AH, GRE, IGMP, entre outros;
+HA - Alta disponibilidade em caso de falha de hardware;
+Envio de notificações por E-mail;`,
     highlights: [
       { icon: Cpu, label: "Processador", value: "Intel® Core Celeron/Pentium/I3/I5/I7" },
       {
@@ -647,10 +748,7 @@ Firewall - Proteção contra ataques e fácil gerenciamento de regras via browse
       "Entregamos para todo o país e trabalhamos somente com transportadoras credenciadas tornando o processo de transporte muito mais seguro e ágil.",
     ],
     downloads: [
-      { name: "Datasheet WEA-F592JE (PT-BR)", url: "#", icon: "📄" },
-      { name: "Manual de Instalação e Expansão PCIe", url: "#", icon: "📋" },
-      { name: "Guia Enterprise pfSense Plus", url: "#", icon: "🛡️" },
-      { name: "Certificações CE / FCC / RoHS", url: "#", icon: "📜" },
+      { name: "Appliance-WEA-F592JE.pdf", url: applianceWeaF592jePdf, icon: "📄" },
     ],
   },
 
@@ -737,7 +835,26 @@ Compatível com distribuições gratuitas de Firewall baseado em FreeBSD, Pfsens
 
 O Appliance para Firewall pfSense é a escolha ideal para quem busca uma solução de segurança de rede poderosa, acessível e sem complicações. Ele pode ser facilmente configurado como firewall, roteador LAN/WAN, appliance VPN, servidor DHCP, servidor DNS e sistema IDS/IPS — tudo isso com suporte a pacotes adicionais que ampliam ainda mais suas funcionalidades. Com o software pfSense já pré-instalado, você conta com uma solução completa, livre de contratos anuais, taxas de licenciamento ou limitações de uso. É alto desempenho, flexibilidade e segurança em um único equipamento, pronto para atender às demandas da sua rede com eficiência e confiabilidade. Compacto, de baixo consumo energético e desenvolvido para oferecer longa vida útil, este appliance combina inovação e economia, sendo ideal para empresas que querem elevar a proteção de seus dados sem comprometer o orçamento.
 
-Firewall - Proteção contra ataques e fácil gerenciamento de regras via browser; IDS/IPS - Detecção e prevenção de intruso na rede; Monitoramento Web Filter Controle de navegação web de forma autenticada ou transparente; Controle do consumo de banda e priorização de serviços essenciais da rede; Conectividade – DNS, DHCP, roteamento; Monitoramento de tráfego na rede; Controle de banda; Regras de acessos por horário; Proteção para colaboradores externos (home-office); VPN – Virtual Private Network - IPsec, OpenVPN, L2TP; Multi-link; Loadbalance, FailOver - Balanceamento dos links de Internet no mesmo servidor; QOS - Serviço que permite limitar a banda de internet de toda a rede ou por IP; DNS Dinâmico; Captive Portal - Login seguro para acesso a rede Wifi de dispositivos móveis e usuários visitantes; Servidor DNS; Integração LDAP, Active Directory; TCP, UDP, TCP/UDP, ICMP, ESP, AH, GRE, IGMP, entre outros; HA - Alta disponibilidade em caso de falha de hardware; Envio de notificações por E-mail.`,
+Firewall - Proteção contra ataques e fácil gerenciamento de regras via browser;
+IDS/IPS - Detecção e prevenção de intruso na rede;
+Monitoramnto Web Filter Controle de navegação web de forma autenticada ou transparente;
+Controle do consumo de banda e priorização de serviços essenciais da rede;
+Conectividade – DNS, DHCP, roteamento
+Monitoramento de tráfego na rede
+Controle de banda
+Regras de acessos por horário;
+Proteção para colaboradores externos (home-office);
+VPN – Virtual Private Network - IPsec, OpenVPN, L2TP
+Multi-link
+Loadbalance, FailOver - Balanceamento dos links de Internet no mesmo servidor.
+QOS - Serviço que permite limitar a banda de internet de toda a rede ou por IP
+DNS Dinamico
+Captive Portal - Login seguro para acesso a rede Wifi de dispositivos móveis e usuários visitantes;
+Servidor DNS
+Integração LDAP, Active Directory;
+TCP, UDP, TCP/UDP, ICMP, ESP, AH, GRE, IGMP, entre outros;
+HA - Alta disponibilidade em caso de falha de hardware;
+Envio de notificações por E-mail;`,
     highlights: [
       {
         icon: Cpu,
