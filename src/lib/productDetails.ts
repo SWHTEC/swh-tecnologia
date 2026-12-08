@@ -524,26 +524,27 @@ Com o software pfSense já pré-instalado, você conta com uma solução complet
 
 Compacto, de baixo consumo energético e desenvolvido para oferecer longa vida útil, este appliance combina inovação e economia, sendo ideal para empresas que querem elevar a proteção de seus dados sem comprometer o orçamento.
 
-Firewall - Proteção contra ataques e fácil gerenciamento de regras via browser;
-IDS/IPS - Detecção e prevenção de intruso na rede;
-Monitoramnto Web Filter Controle de navegação web de forma autenticada ou transparente;
-Controle do consumo de banda e priorização de serviços essenciais da rede;
-Conectividade – DNS, DHCP, roteamento
-Monitoramento de tráfego na rede
-Controle de banda
-Regras de acessos por horário;
-Proteção para colaboradores externos (home-office);
-VPN – Virtual Private Network - IPsec, OpenVPN, L2TP
-Multi-link
+Principais funcionalidades:
+Firewall - Proteção contra ataques e fácil gerenciamento de regras via browser.
+IDS/IPS - Detecção e prevenção de intruso na rede.
+Monitoramento Web Filter - Controle de navegação web de forma autenticada ou transparente.
+Controle do consumo de banda e priorização de serviços essenciais da rede.
+Conectividade – DNS, DHCP, roteamento.
+Monitoramento de tráfego na rede.
+Controle de banda.
+Regras de acessos por horário.
+Proteção para colaboradores externos (home-office).
+VPN – Virtual Private Network - IPsec, OpenVPN, L2TP.
+Multi-link.
 Loadbalance, FailOver - Balanceamento dos links de Internet no mesmo servidor.
-QOS - Serviço que permite limitar a banda de internet de toda a rede ou por IP
-DNS Dinamico
-Captive Portal - Login seguro para acesso a rede Wifi de dispositivos móveis e usuários visitantes;
-Servidor DNS
-Integração LDAP, Active Directory;
-TCP, UDP, TCP/UDP, ICMP, ESP, AH, GRE, IGMP, entre outros;
-HA - Alta disponibilidade em caso de falha de hardware;
-Envio de notificações por E-mail;`,
+QOS - Serviço que permite limitar a banda de internet de toda a rede ou por IP.
+DNS Dinâmico.
+Captive Portal - Login seguro para acesso a rede Wifi de dispositivos móveis e usuários visitantes.
+Servidor DNS.
+Integração LDAP, Active Directory.
+TCP, UDP, TCP/UDP, ICMP, ESP, AH, GRE, IGMP, entre outros.
+HA - Alta disponibilidade em caso de falha de hardware.
+Envio de notificações por E-mail.`,
     highlights: [
       { icon: Cpu, label: "Processador", value: "Intel® B75 (Celeron/Pentium/i3/i5/i7)" },
       { icon: Network, label: "Interfaces", value: "6 x Intel® 82583V Gigabit Ethernet" },

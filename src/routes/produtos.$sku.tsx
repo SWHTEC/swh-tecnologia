@@ -14,8 +14,6 @@ import weaEpj414l from "@/assets/wea-epj414l.jpg";
 import weaSw1p4l from "@/assets/wea-sw1p4l.jpg";
 import weaRoj414l from "@/assets/wea-roj414l.jpg";
 import weaRoj416l from "@/assets/wea-roj416l.jpg";
-import weaGtj644l from "@/assets/wea-gtj644l.jpg";
-import weaGtj646l from "@/assets/wea-gtj646l.jpg";
 import weaB75a6l from "@/assets/wea-b75a6l.jpg";
 import weaAt1581n from "@/assets/wea-at1581n.jpg";
 import weaF592je from "@/assets/wea-f592je.jpg";
@@ -34,10 +32,6 @@ import weaRoj414l1 from "@/assets/wea-roj414l-1.jpg";
 import weaRoj414l2 from "@/assets/wea-roj414l-2.jpg";
 import weaRoj416l1 from "@/assets/wea-roj416l-1.jpg";
 import weaRoj416l2 from "@/assets/wea-roj416l-2.jpg";
-import weaGtj644l1 from "@/assets/wea-gtj644l-1.jpg";
-import weaGtj644l2 from "@/assets/wea-gtj644l-2.jpg";
-import weaGtj646l1 from "@/assets/wea-gtj646l-1.jpg";
-import weaGtj646l2 from "@/assets/wea-gtj646l-2.jpg";
 import weaB75a6l1 from "@/assets/wea-b75a6l-1.jpg";
 import weaB75a6l2 from "@/assets/wea-b75a6l-2.jpg";
 import weaB75a6l3 from "@/assets/wea-b75a6l-3.jpg";
@@ -64,8 +58,8 @@ const productImagesMap: Record<string, string> = {
   "wea-sw1p4l.jpg": weaSw1p4l,
   "wea-roj414l.jpg": weaRoj414l,
   "wea-roj416l.jpg": weaRoj416l,
-  "wea-gtj644l.jpg": weaGtj644l,
-  "wea-gtj646l.jpg": weaGtj646l,
+  "wea-gtj644l.jpg": weaRoj414l,
+  "wea-gtj646l.jpg": weaRoj416l,
   "wea-b75a6l.jpg": weaB75a6l,
   "wea-at1581n.jpg": weaAt1581n,
   "wea-f592je.jpg": weaF592je,
@@ -84,10 +78,6 @@ const productImagesMap: Record<string, string> = {
   "wea-roj414l-2.jpg": weaRoj414l2,
   "wea-roj416l-1.jpg": weaRoj416l1,
   "wea-roj416l-2.jpg": weaRoj416l2,
-  "wea-gtj644l-1.jpg": weaGtj644l1,
-  "wea-gtj644l-2.jpg": weaGtj644l2,
-  "wea-gtj646l-1.jpg": weaGtj646l1,
-  "wea-gtj646l-2.jpg": weaGtj646l2,
   "wea-b75a6l-1.jpg": weaB75a6l1,
   "wea-b75a6l-2.jpg": weaB75a6l2,
   "wea-b75a6l-3.jpg": weaB75a6l3,
@@ -115,8 +105,8 @@ const skuImageFiles: Record<string, string[]> = {
   "WEA-SW1P4L": ["wea-sw1p4l.jpg", "wea-sw1p4l-1.jpg", "wea-sw1p4l-2.jpg"],
   "WEA-ROJ414L": ["wea-roj414l.jpg", "wea-roj414l-1.jpg", "wea-roj414l-2.jpg"],
   "WEA-ROJ416L": ["wea-roj416l.jpg", "wea-roj416l-1.jpg", "wea-roj416l-2.jpg"],
-  "WEA-GTJ644L": ["wea-gtj644l.jpg", "wea-gtj644l-1.jpg", "wea-gtj644l-2.jpg"],
-  "WEA-GTJ646L": ["wea-gtj646l.jpg", "wea-gtj646l-1.jpg", "wea-gtj646l-2.jpg"],
+  "WEA-GTJ644L": ["wea-roj414l.jpg", "wea-roj414l-1.jpg", "wea-roj414l-2.jpg"],
+  "WEA-GTJ646L": ["wea-roj416l.jpg", "wea-roj416l-1.jpg", "wea-roj416l-2.jpg"],
   "WEA-B75A6L": ["wea-b75a6l.jpg", "wea-b75a6l-1.jpg", "wea-b75a6l-2.jpg", "wea-b75a6l-3.jpg"],
   "WEA-AT1581N": ["wea-at1581n.jpg", "wea-at1581n-1.jpg", "wea-at1581n-2.jpg"],
   "WEA-F592JE": ["wea-f592je.jpg", "wea-f592je-1.jpg", "wea-f592je-2.jpg"],
@@ -226,7 +216,7 @@ function ProductDetailPage() {
     { id: "desc", label: "Descrição" },
     { id: "specs", label: "Especificações Técnicas" },
     ...(differentials.length > 0 ? [{ id: "diff", label: "Diferencial" }] : []),
-    ...(downloads.length > 0 ? [{ id: "downloads", label: "Downloads" }] : []),
+    ...(downloads.length > 0 ? [{ id: "downloads", label: "Download" }] : []),
   ];
 
   // Resolved values ────────────────────────────────────────────────────────
@@ -518,21 +508,50 @@ function ProductDetailPage() {
               className="mt-0 h-auto bg-white border border-border rounded-b-sm p-8"
             >
               {techSpecs.length > 0 ? (
-                <div className="flex flex-col text-sm">
-                  {techSpecs.map((spec, idx) => (
-                    <div
-                      key={idx}
-                      className="flex flex-col sm:flex-row py-4 border-b border-border last:border-0 gap-4 sm:gap-8"
-                    >
-                      <div className="sm:w-2/5 font-medium text-foreground shrink-0 text-[11px] leading-snug">
-                        {spec.label}
+                sku === "WEA-B75A6L" ? (
+                  <div className="overflow-x-auto">
+                    <table className="w-full border-collapse text-sm">
+                      <thead>
+                        <tr className="border-b border-border bg-surface-soft">
+                          <th className="w-2/5 px-4 py-3 text-left text-[11px] font-bold uppercase tracking-wide text-foreground">
+                            Característica
+                          </th>
+                          <th className="px-4 py-3 text-left text-[11px] font-bold uppercase tracking-wide text-foreground">
+                            Especificação
+                          </th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {techSpecs.map((spec, idx) => (
+                          <tr key={idx} className="border-b border-border last:border-0">
+                            <td className="px-4 py-4 align-top font-medium text-foreground text-[11px]">
+                              {spec.label}
+                            </td>
+                            <td className="px-4 py-4 align-top text-muted-foreground text-[11px] leading-relaxed">
+                              {spec.value}
+                            </td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                ) : (
+                  <div className="flex flex-col text-sm">
+                    {techSpecs.map((spec, idx) => (
+                      <div
+                        key={idx}
+                        className="flex flex-col sm:flex-row py-4 border-b border-border last:border-0 gap-4 sm:gap-8"
+                      >
+                        <div className="sm:w-2/5 font-medium text-foreground shrink-0 text-[11px] leading-snug">
+                          {spec.label}
+                        </div>
+                        <div className="text-muted-foreground text-[11px] leading-relaxed">
+                          {spec.value}
+                        </div>
                       </div>
-                      <div className="text-muted-foreground text-[11px] leading-relaxed">
-                        {spec.value}
-                      </div>
-                    </div>
-                  ))}
-                </div>
+                    ))}
+                  </div>
+                )
               ) : (
                 <p className="text-muted-foreground text-sm">
                   Especificações técnicas detalhadas serão disponibilizadas em breve. Entre em
@@ -548,6 +567,9 @@ function ProductDetailPage() {
             >
               {differentials.length > 0 ? (
                 <div className="space-y-4">
+                  {sku === "WEA-B75A6L" && (
+                    <h2 className="text-xl font-bold text-foreground mb-6">Por que escolher nossos Appliances?</h2>
+                  )}
                   {differentials.map((diff, idx) => (
                     <div
                       key={idx}
