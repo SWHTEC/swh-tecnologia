@@ -4,6 +4,8 @@ import applianceWeaAt1581nPdf from "@/assets/pdf/Appliance-WEA-AT1581N.pdf";
 import applianceWeaB75a6lPdf from "@/assets/pdf/Appliance-WEA-B75A6L.pdf";
 import applianceWeaEpj414lPdf from "@/assets/pdf/Appliance-WEA-EPJ414L.pdf";
 import applianceWeaF592jePdf from "@/assets/pdf/Appliance-WEA-F592JE.pdf";
+import applianceWeaGtj644lPdf from "@/assets/pdf/Appliance-WEA-GTJ644L.pdf";
+import applianceWeaGtj646lPdf from "@/assets/pdf/Appliance-WEA-GTJ646L.pdf";
 import applianceWeaRoj414lPdf from "@/assets/pdf/Appliance-WEA-ROJ414L.pdf";
 import applianceWeaRoj416lPdf from "@/assets/pdf/Appliance-WEA-ROJ416L.pdf";
 import applianceWeaSw1p4lPdf from "@/assets/pdf/Appliance-WEA-SW1P4L.pdf";
@@ -422,7 +424,9 @@ Compacto, de baixo consumo energético e desenvolvido para oferecer longa vida �
       "Solução completa de firewall sem necessidade de licenciamento.",
       "Entregamos para todo o pais e trabalhamos somente com transportadoras credenciadas tornando o processo de transporte muito mais seguro e ágil.",
     ],
-    downloads: [],
+    downloads: [
+      { name: "Appliance-WEA-GTJ644L.pdf", url: applianceWeaGtj644lPdf, icon: "📄" },
+    ],
     officialUrl: "https://www.swh.net.br/firewall/appliance-firewall-pfsense-WEA-GTJ644L.shtm",
   },
   "WEA-GTJ646L": {
@@ -500,7 +504,9 @@ Envio de notificações por E-mail;`,
       "Solução completa de firewall sem necessidade de licenciamento.",
       "Entregamos para todo o pais e trabalhamos somente com transportadoras credenciadas tornando o processo de transporte muito mais seguro e ágil.",
     ],
-    downloads: [],
+    downloads: [
+      { name: "Appliance-WEA-GTJ646L.pdf", url: applianceWeaGtj646lPdf, icon: "📄" },
+    ],
     officialUrl: "https://www.swh.net.br/firewall/appliance-firewall-pfsense-WEA-GTJ646L.shtm",
   },
 

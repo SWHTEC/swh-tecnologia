@@ -634,64 +634,6 @@ function ProductDetailPage() {
         {/* Removido a pedido do cliente */}
       </section>
 
-      {/* Related Products – full width */}
-      <div className="max-w-7xl mx-auto px-6 pt-8 pb-8 md:pt-12 md:pb-12">
-        <RelatedProducts currentSku={sku} />
-      </div>
     </>
-  );
-}
-
-// ── Related Products Component ───────────────────────────────────────────────
-function RelatedProducts({ currentSku }: { currentSku: string }) {
-  const currentProduct = products.find((p) => p.sku === currentSku);
-  if (!currentProduct) return null;
-
-  const related = products
-    .filter((p) => p.sku !== currentSku && p.category === currentProduct.category)
-    .slice(0, 3);
-
-  if (related.length === 0) return null;
-
-  return (
-    <div className="pt-3 border-t border-border">
-      <div className="text-[10px] font-mono font-bold uppercase tracking-widest text-primary mb-2">
-        Outros produtos
-      </div>
-      <h2 className="text-2xl font-bold mb-4">
-        Mais da linha {currentProduct.category === "pabx" ? "PABX-IP" : "Firewall"}
-      </h2>
-      <div className="grid md:grid-cols-3 gap-6">
-        {related.map((p) => {
-          const img =
-            (skuImages[p.sku] ?? [])[0] ?? productImagesMap[p.image] ?? productImagesMap["wea-epj414l.jpg"];
-          return (
-            <a
-              key={p.sku}
-              href={`/produtos/${getProductSlug(p.sku)}`}
-              className="group bg-white border border-border hover:border-primary transition-colors flex flex-col"
-            >
-              <div className="aspect-[5/3] overflow-hidden bg-surface-soft">
-                <img
-                  src={img}
-                  alt={p.name}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  loading="lazy"
-                />
-              </div>
-              <div className="p-5 flex flex-col flex-1">
-                <span className="font-mono text-[9px] font-bold text-primary uppercase tracking-widest mb-1">
-                  {p.tier}
-                </span>
-                <h3 className="font-bold text-sm mb-3 leading-snug">{p.name}</h3>
-                <span className="mt-auto text-[10px] font-bold uppercase tracking-widest text-primary group-hover:text-navy transition-colors flex items-center gap-1">
-                  Ver detalhes <ChevronRight className="size-3" />
-                </span>
-              </div>
-            </a>
-          );
-        })}
-      </div>
-    </div>
   );
 }
