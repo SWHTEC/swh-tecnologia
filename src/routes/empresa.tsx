@@ -1,22 +1,9 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, Target, Eye, Heart, Award } from "lucide-react";
+import { createSeo, PAGE_SEO } from "@/lib/seo";
 
 export const Route = createFileRoute("/empresa")({
-  head: () => ({
-    meta: [
-      { title: "Empresa — SWH Tecnologia Computacional" },
-      {
-        name: "description",
-        content:
-          "Conheça a SWH: fabricante brasileira de hardware industrial desde 1999, especializada em appliances de firewall, PABX-IP e computação industrial.",
-      },
-      { property: "og:title", content: "Empresa — SWH" },
-      {
-        property: "og:description",
-        content: "Quem somos, missão, visão, valores e diferenciais da SWH Tecnologia Computacional.",
-      },
-    ],
-  }),
+  head: () => createSeo(PAGE_SEO.empresa, "/empresa"),
   component: EmpresaPage,
 });
 

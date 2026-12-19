@@ -17,6 +17,7 @@ import { Route as SegmentosRouteImport } from './routes/segmentos'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as SolucoesRouteImport } from './routes/solucoes'
 import { Route as SuporteRouteImport } from './routes/suporte'
+import { Route as ApiCotacaoRouteImport } from './routes/api/cotacao'
 import { Route as ProdutosSkuRouteImport } from './routes/produtos.$sku'
 import { Route as ProdutosPcIndustrialRouteImport } from './routes/produtos.pc-industrial'
 
@@ -60,6 +61,11 @@ const SuporteRoute = SuporteRouteImport.update({
   path: '/suporte',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiCotacaoRoute = ApiCotacaoRouteImport.update({
+  id: '/api/cotacao',
+  path: '/api/cotacao',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ProdutosSkuRoute = ProdutosSkuRouteImport.update({
   id: '/$sku',
   path: '/$sku',
@@ -80,6 +86,7 @@ export interface FileRoutesByFullPath {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/solucoes': typeof SolucoesRoute
   '/suporte': typeof SuporteRoute
+  '/api/cotacao': typeof ApiCotacaoRoute
   '/produtos/$sku': typeof ProdutosSkuRoute
   '/produtos/pc-industrial': typeof ProdutosPcIndustrialRoute
 }
@@ -92,6 +99,7 @@ export interface FileRoutesByTo {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/solucoes': typeof SolucoesRoute
   '/suporte': typeof SuporteRoute
+  '/api/cotacao': typeof ApiCotacaoRoute
   '/produtos/$sku': typeof ProdutosSkuRoute
   '/produtos/pc-industrial': typeof ProdutosPcIndustrialRoute
 }
@@ -105,6 +113,7 @@ export interface FileRoutesById {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/solucoes': typeof SolucoesRoute
   '/suporte': typeof SuporteRoute
+  '/api/cotacao': typeof ApiCotacaoRoute
   '/produtos/$sku': typeof ProdutosSkuRoute
   '/produtos/pc-industrial': typeof ProdutosPcIndustrialRoute
 }
@@ -119,6 +128,7 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/solucoes'
     | '/suporte'
+    | '/api/cotacao'
     | '/produtos/$sku'
     | '/produtos/pc-industrial'
   fileRoutesByTo: FileRoutesByTo
@@ -131,6 +141,7 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/solucoes'
     | '/suporte'
+    | '/api/cotacao'
     | '/produtos/$sku'
     | '/produtos/pc-industrial'
   id:
@@ -143,6 +154,7 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/solucoes'
     | '/suporte'
+    | '/api/cotacao'
     | '/produtos/$sku'
     | '/produtos/pc-industrial'
   fileRoutesById: FileRoutesById
@@ -156,6 +168,7 @@ export interface RootRouteChildren {
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   SolucoesRoute: typeof SolucoesRoute
   SuporteRoute: typeof SuporteRoute
+  ApiCotacaoRoute: typeof ApiCotacaoRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -216,6 +229,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SuporteRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/cotacao': {
+      id: '/api/cotacao'
+      path: '/api/cotacao'
+      fullPath: '/api/cotacao'
+      preLoaderRoute: typeof ApiCotacaoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/produtos/$sku': {
       id: '/produtos/$sku'
       path: '/$sku'
@@ -256,6 +276,7 @@ const rootRouteChildren: RootRouteChildren = {
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   SolucoesRoute: SolucoesRoute,
   SuporteRoute: SuporteRoute,
+  ApiCotacaoRoute: ApiCotacaoRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

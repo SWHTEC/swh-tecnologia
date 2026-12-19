@@ -1,23 +1,10 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, ShieldCheck, Server, Lock, Activity, Eye, Network, Shield } from "lucide-react";
 import { PageHeader } from "./empresa";
+import { createSeo, PAGE_SEO } from "@/lib/seo";
 
 export const Route = createFileRoute("/solucoes")({
-  head: () => ({
-    meta: [
-      { title: "Appliance Firewall — Defesa e Segurança Cibernética | SWH" },
-      {
-        name: "description",
-        content:
-          "O Appliance de Firewall destaca-se como uma das principais linhas de defesa, atuando como um guardião vigilante contra acessos não autorizados e ataques cibernéticos.",
-      },
-      { property: "og:title", content: "Appliance Firewall SWH" },
-      {
-        property: "og:description",
-        content: "Segurança de rede inteligente e confiável para sua empresa.",
-      },
-    ],
-  }),
+  head: () => createSeo(PAGE_SEO.solucoes, "/solucoes"),
   component: SolucoesPage,
 });
 

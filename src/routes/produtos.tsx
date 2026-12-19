@@ -2,6 +2,7 @@ import { createFileRoute, Outlet, useChildMatches, useNavigate } from "@tanstack
 import { useEffect, useState } from "react";
 import { products, type Product } from "@/lib/products";
 import { getProductSlug } from "@/lib/product-slugs";
+import { CATALOG_SEO, createSeo, PAGE_SEO } from "@/lib/seo";
 import { PageHeader } from "./empresa";
 import { ChevronRight } from "lucide-react";
 
@@ -50,21 +51,18 @@ export const Route = createFileRoute("/produtos")({
         ? search.category
         : undefined,
   }),
-  head: () => ({
-    meta: [
-      { title: "Produtos — Catálogo Completo de Appliances | SWH" },
-      {
-        name: "description",
-        content:
-          "Catálogo SWH: appliances de firewall (pfSense, OPNsense), PABX-IP e computadores industriais. SKUs Entry Level a Missão Crítica.",
-      },
-      { property: "og:title", content: "Catálogo de Produtos SWH" },
-      {
-        property: "og:description",
-        content: "Especificações técnicas dos appliances Firewall e PABX-IP fabricados pela SWH.",
-      },
-    ],
-  }),
+  head: ({ match, matches }) => {
+    const category = match.search.category;
+    const path = category ? `/produtos?category=${category}` : "/produtos";
+    const config = category ? CATALOG_SEO[category] : PAGE_SEO.produtos;
+    const seo = createSeo(config, path);
+    const hasChildRoute = matches.some(
+      (routeMatch) =>
+        routeMatch.routeId === "/produtos/$sku" ||
+        routeMatch.routeId === "/produtos/pc-industrial",
+    );
+    return hasChildRoute ? { meta: seo.meta } : seo;
+  },
   component: ProdutosPage,
 });
 

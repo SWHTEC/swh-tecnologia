@@ -1,17 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import catPabx from "@/assets/cat-pabx.jpg";
+import { createSeo, PAGE_SEO } from "@/lib/seo";
 
 export const Route = createFileRoute("/produtos/pc-industrial")({
-  head: () => ({
-    meta: [
-      { title: "Appliances para PABX IP — SWH" },
-      {
-        name: "description",
-        content: "Appliances para PABX IP. Plataformas avançadas para comunicação corporativa.",
-      },
-    ],
-  }),
+  head: () => createSeo(PAGE_SEO.pabx, "/produtos/pc-industrial"),
   component: PabxIpPage,
 });
 
@@ -96,7 +89,7 @@ function PabxIpPage() {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 py-10 sm:py-12 md:py-20">
         {!selectedProduct ? (
           <div>
-            <h2 className="text-3xl font-bold mb-10">Appliances para PABX IP</h2>
+            <h1 className="text-3xl font-bold mb-10">Appliances para PABX IP</h1>
 
             <div className="flex flex-wrap gap-6 mb-12 border-b border-border text-sm font-bold uppercase tracking-wider text-muted-foreground">
               <button
@@ -169,7 +162,7 @@ function PabxIpPage() {
               &larr; Voltar para lista
             </button>
 
-            <h2 className="text-3xl font-bold mb-12">{selectedProduct.title}</h2>
+            <h1 className="text-3xl font-bold mb-12">{selectedProduct.title}</h1>
 
             <div className="grid lg:grid-cols-2 gap-12 items-center mb-16">
               <div className="relative aspect-video bg-white flex flex-col items-center justify-center">

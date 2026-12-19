@@ -5,24 +5,10 @@ import catFirewall from "@/assets/cat-firewall.jpg";
 import catPabx from "@/assets/cat-pabx.jpg";
 import catIndustrial from "@/assets/cat-industrial.jpg";
 import catOem from "@/assets/cat-oem.jpg";
+import { createSeo, PAGE_SEO } from "@/lib/seo";
 
 export const Route = createFileRoute("/")({
-  head: () => ({
-    meta: [
-      { title: "SWH - Tecnologia Computacional" },
-      {
-        name: "description",
-        content:
-          "Fabricamos appliances de firewall (pfSense/OPNsense), PABX-IP e computadores industriais. Hardware brasileiro desde 1999. Sem licenciamento.",
-      },
-      { property: "og:title", content: "SWH Tecnologia Computacional" },
-      {
-        property: "og:description",
-        content:
-          "Hardware industrial brasileiro para firewall, telefonia IP e computação de borda em ambientes críticos.",
-      },
-    ],
-  }),
+  head: () => createSeo(PAGE_SEO.home, "/"),
   component: HomePage,
 });
 

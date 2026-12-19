@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { MapPin, Phone, Mail, MessageCircle, Send, CheckCircle2 } from "lucide-react";
 import { PageHeader } from "./empresa";
+import { createSeo, PAGE_SEO } from "@/lib/seo";
 
 const WHATSAPP_NUMBER = "5512991142389";
 const WHATSAPP_MESSAGE =
@@ -9,30 +10,50 @@ const WHATSAPP_MESSAGE =
 const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${WHATSAPP_MESSAGE}`;
 
 export const Route = createFileRoute("/contato")({
-  head: () => ({
-    meta: [
-      { title: "Contato — Fale com a SWH Tecnologia Computacional" },
-      {
-        name: "description",
-        content:
-          "Solicite cotação, datasheet ou converse com nossos especialistas. Atendimento comercial em São José dos Campos — SP.",
-      },
-      { property: "og:title", content: "Contato — SWH" },
-      {
-        property: "og:description",
-        content: "Cotações, suporte técnico e projetos OEM. Fale com a SWH.",
-      },
-    ],
-  }),
+  head: () => createSeo(PAGE_SEO.contato, "/contato"),
   component: ContatoPage,
 });
 
 function ContatoPage() {
-  const [sent, setSent] = useState(false);
+  const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">("idle");
 
-  function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
+  async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    setSent(true);
+    const form = e.currentTarget;
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      return;
+    }
+
+    setStatus("sending");
+    const formData = new FormData(form);
+    const payload = {
+      nome: String(formData.get("nome") ?? "").trim(),
+      empresa: String(formData.get("empresa") ?? "").trim(),
+      email: String(formData.get("email") ?? "").trim(),
+      telefone: String(formData.get("telefone") ?? "").trim(),
+      mensagem: String(formData.get("mensagem") ?? "").trim(),
+      website: String(formData.get("website") ?? ""),
+      submittedAt: Number(formData.get("submittedAt")),
+    };
+
+    try {
+      const response = await fetch("/api/cotacao", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+      });
+
+      if (!response.ok) {
+        setStatus("error");
+        return;
+      }
+
+      form.reset();
+      setStatus("success");
+    } catch {
+      setStatus("error");
+    }
   }
 
   return (
@@ -51,14 +72,13 @@ function ContatoPage() {
           </div>
           <h2 className="text-3xl font-bold mb-10">Solicitar cotação</h2>
 
-          {sent ? (
+          {status === "success" ? (
             <div className="bg-surface-soft border border-primary/30 p-10 text-center">
               <CheckCircle2 className="size-12 text-primary mx-auto mb-4" />
-              <h3 className="text-xl font-bold mb-2">Mensagem registrada</h3>
-              <p className="text-muted-foreground">
-                Nosso time comercial entrará em contato em até 1 dia útil. Para urgências, use o
-                WhatsApp ao lado.
-              </p>
+              <h3 className="text-xl font-bold mb-2">
+                Solicitação enviada com sucesso! Nossa equipe comercial entrará em contato.
+              </h3>
+              <p className="text-muted-foreground">Nossa equipe comercial entrará em contato.</p>
             </div>
           ) : (
             <form onSubmit={handleSubmit} className="space-y-5">
@@ -78,17 +98,32 @@ function ContatoPage() {
                 <textarea
                   name="mensagem"
                   rows={5}
-                  required
                   placeholder="Descreva sua necessidade: modelos de interesse, volume estimado, prazo..."
                   className="w-full border border-border bg-white px-4 py-3 text-sm focus:outline-none focus:border-primary transition-colors resize-none"
                 />
               </div>
+              <input type="hidden" name="submittedAt" value={Date.now()} />
+              <input
+                type="text"
+                name="website"
+                tabIndex={-1}
+                autoComplete="off"
+                aria-hidden="true"
+                className="hidden"
+              />
               <button
                 type="submit"
+                disabled={status === "sending"}
                 className="w-full sm:w-auto bg-primary text-primary-foreground px-5 sm:px-8 py-4 font-bold uppercase text-xs tracking-widest hover:brightness-110 transition-all inline-flex items-center justify-center gap-2"
               >
-                Enviar Solicitação <Send className="size-4" />
+                {status === "sending" ? "Enviando..." : "Enviar Solicitação"}
+                <Send className="size-4" />
               </button>
+              {status === "error" && (
+                <p role="alert" className="text-sm text-red-600">
+                  Não foi possível enviar sua solicitação. Tente novamente.
+                </p>
+              )}
             </form>
           )}
         </div>

@@ -4,6 +4,7 @@ import { ChevronLeft, ChevronRight, Shield, ArrowUpRight, ExternalLink } from "l
 import { products } from "@/lib/products";
 import { getProductDetail } from "@/lib/productDetails";
 import { getProductSlug, getProductSku } from "@/lib/product-slugs";
+import { createSeo, PRODUCT_SEO } from "@/lib/seo";
 import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/components/ui/tabs";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -145,25 +146,12 @@ export const Route = createFileRoute("/produtos/$sku")({
   },
   head: ({ params }) => {
     const sku = getProductSku(params.sku);
-    const detail = getProductDetail(sku);
-    const catalog = products.find((p) => p.sku === sku);
-    const name = detail?.name ?? catalog?.name ?? sku;
-    const description =
-      detail?.shortDescription ?? "Appliance SWH — especificações técnicas completas.";
-    return {
-      links: [
-        {
-          rel: "canonical",
-          href: `https://www.swh.net.br/produtos/${getProductSlug(sku)}`,
-        },
-      ],
-      meta: [
-        { title: `${name} — SWH` },
-        { name: "description", content: description },
-        { property: "og:title", content: name },
-        { property: "og:description", content: description },
-      ],
+    const config = PRODUCT_SEO[sku] ?? {
+      title: "Produto SWH | Especificações Técnicas",
+      description:
+        "Conheça os produtos SWH e consulte especificações técnicas e condições comerciais.",
     };
+    return createSeo(config, `/produtos/${getProductSlug(sku)}`);
   },
   component: ProductDetailPage,
 });

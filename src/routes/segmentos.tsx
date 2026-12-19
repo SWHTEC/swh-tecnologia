@@ -2,23 +2,10 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { Factory, Wifi, Antenna, Wrench, Building2, Landmark } from "lucide-react";
 import { segments } from "@/lib/products";
 import { PageHeader } from "./empresa";
+import { createSeo, PAGE_SEO } from "@/lib/seo";
 
 export const Route = createFileRoute("/segmentos")({
-  head: () => ({
-    meta: [
-      { title: "Segmentos Atendidos — Indústria, ISP, Telecom, Governo | SWH" },
-      {
-        name: "description",
-        content:
-          "Soluções SWH para indústria, ISPs, telecom, integradores, corporativo e governo — hardware industrial brasileiro para cada vertical.",
-      },
-      { property: "og:title", content: "Segmentos Atendidos — SWH" },
-      {
-        property: "og:description",
-        content: "Como o hardware SWH resolve desafios de cada vertical: indústria, ISPs, telecom e mais.",
-      },
-    ],
-  }),
+  head: () => createSeo(PAGE_SEO.segmentos, "/segmentos"),
   component: SegmentosPage,
 });
 

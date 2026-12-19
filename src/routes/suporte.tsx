@@ -7,20 +7,10 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
+import { createSeo, PAGE_SEO } from "@/lib/seo";
 
 export const Route = createFileRoute("/suporte")({
-  head: () => ({
-    meta: [
-      { title: "Suporte — Garantia, RMA, Downloads e FAQ | SWH" },
-      {
-        name: "description",
-        content:
-          "Central de suporte SWH: política de garantia, processo de RMA, downloads de datasheets e perguntas frequentes.",
-      },
-      { property: "og:title", content: "Suporte — SWH" },
-      { property: "og:description", content: "Garantia, RMA, downloads e FAQ dos produtos SWH." },
-    ],
-  }),
+  head: () => createSeo(PAGE_SEO.suporte, "/suporte"),
   component: SuportePage,
 });
 
