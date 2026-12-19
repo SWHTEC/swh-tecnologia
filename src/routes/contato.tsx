@@ -8,6 +8,7 @@ const WHATSAPP_NUMBER = "5512991142389";
 const WHATSAPP_MESSAGE =
   "Ol%C3%A1!%20Seja%20bem-vindo(a)!%20%0AAgradecemos%20seu%20contato!%20Ser%C3%A1%20um%20prazer%20atend%C3%AA-lo(a).%0AComo%20podemos%20ajudar%20voc%C3%AA%20hoje%3F";
 const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${WHATSAPP_MESSAGE}`;
+const VERCEL_API_URL = "https://swh-tecnologia-five.vercel.app/api/cotacao";
 
 export const Route = createFileRoute("/contato")({
   head: () => createSeo(PAGE_SEO.contato, "/contato"),
@@ -38,11 +39,23 @@ function ContatoPage() {
     };
 
     try {
-      const response = await fetch("/api/cotacao", {
+      let response = await fetch("/api/cotacao", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(payload),
       });
+
+      if (
+        !response.ok &&
+        window.location.hostname === "www.swhtecnologia.com.br" &&
+        (response.status === 404 || response.status === 500)
+      ) {
+        response = await fetch(VERCEL_API_URL, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload),
+        });
+      }
 
       if (!response.ok) {
         setStatus("error");

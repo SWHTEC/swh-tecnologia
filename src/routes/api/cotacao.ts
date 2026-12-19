@@ -12,6 +12,20 @@ const requestSchema = z.object({
   submittedAt: z.number().finite(),
 });
 
+const ALLOWED_ORIGINS = new Set([
+  "https://www.swhtecnologia.com.br",
+  "https://swh-tecnologia-five.vercel.app",
+]);
+
+function corsHeaders(origin: string | null) {
+  if (!origin || !ALLOWED_ORIGINS.has(origin)) return {};
+  return {
+    "Access-Control-Allow-Origin": origin,
+    "Access-Control-Allow-Headers": "Content-Type",
+    "Access-Control-Allow-Methods": "POST, OPTIONS",
+  };
+}
+
 function escapeHtml(value: string) {
   return value.replace(/[&<>"']/g, (character) => {
     const entities: Record<string, string> = {
@@ -25,10 +39,10 @@ function escapeHtml(value: string) {
   });
 }
 
-function jsonResponse(body: object, status: number) {
+function jsonResponse(body: object, status: number, origin: string | null) {
   return Response.json(body, {
     status,
-    headers: { "Cache-Control": "no-store" },
+    headers: { "Cache-Control": "no-store", ...corsHeaders(origin) },
   });
 }
 
@@ -36,22 +50,23 @@ export const Route = createFileRoute("/api/cotacao")({
   server: {
     handlers: {
       POST: async ({ request }) => {
+        const origin = request.headers.get("origin");
         let payload: unknown;
         try {
           payload = await request.json();
         } catch {
-          return jsonResponse({ error: "Dados inválidos." }, 400);
+          return jsonResponse({ error: "Dados inválidos." }, 400, origin);
         }
 
         const parsed = requestSchema.safeParse(payload);
         if (!parsed.success) {
-          return jsonResponse({ error: "Dados inválidos." }, 400);
+          return jsonResponse({ error: "Dados inválidos." }, 400, origin);
         }
 
         const data = parsed.data;
         const elapsedMilliseconds = Date.now() - data.submittedAt;
         if (data.website || elapsedMilliseconds < 3000) {
-          return jsonResponse({ error: "Solicitação não aceita." }, 400);
+          return jsonResponse({ error: "Solicitação não aceita." }, 400, origin);
         }
 
         const apiKey = process.env.RESEND_API_KEY;
@@ -59,7 +74,7 @@ export const Route = createFileRoute("/api/cotacao")({
         const to = process.env.MAIL_TO;
         if (!apiKey || !from || !to) {
           console.error("Configuração de envio de e-mail ausente.");
-          return jsonResponse({ error: "Serviço de envio indisponível." }, 500);
+          return jsonResponse({ error: "Serviço de envio indisponível." }, 500, origin);
         }
 
         const text = [
@@ -97,16 +112,21 @@ export const Route = createFileRoute("/api/cotacao")({
           });
         } catch (error) {
           console.error("Falha ao conectar ao serviço Resend.", error);
-          return jsonResponse({ error: "Não foi possível enviar." }, 502);
+          return jsonResponse({ error: "Não foi possível enviar." }, 502, origin);
         }
 
         if (deliveryResult.error) {
           console.error("Falha no serviço Resend.", deliveryResult.error);
-          return jsonResponse({ error: "Não foi possível enviar." }, 502);
+          return jsonResponse({ error: "Não foi possível enviar." }, 502, origin);
         }
 
-        return jsonResponse({ success: true }, 200);
+        return jsonResponse({ success: true }, 200, origin);
       },
+      OPTIONS: async ({ request }) =>
+        new Response(null, {
+          status: 204,
+          headers: corsHeaders(request.headers.get("origin")),
+        }),
     },
   },
 });
