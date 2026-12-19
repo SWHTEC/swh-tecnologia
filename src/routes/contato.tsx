@@ -91,7 +91,9 @@ function ContatoPage() {
               <h3 className="text-xl font-bold mb-2">
                 Solicitação enviada com sucesso! Nossa equipe comercial entrará em contato.
               </h3>
-              <p className="text-muted-foreground">Nossa equipe comercial entrará em contato.</p>
+              <p className="text-muted-foreground">
+                Agradecemos seu interesse em nossos produtos e soluções!
+              </p>
             </div>
           ) : (
             <form onSubmit={handleSubmit} className="space-y-5">
