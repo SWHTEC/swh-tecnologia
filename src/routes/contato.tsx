@@ -188,7 +188,7 @@ function ContatoPage() {
               Horário
             </div>
             <p className="font-semibold">Segunda a sexta-feira</p>
-            <p className="text-sm text-muted-foreground">08h às 18h (horário de Brasília)</p>
+            <p className="text-sm text-muted-foreground">09h às 18h (horário de Brasília)</p>
           </div>
         </div>
       </section>
