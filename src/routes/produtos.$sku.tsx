@@ -219,7 +219,7 @@ function ProductDetailPage() {
 
   return (
     <>
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 pt-6 pb-8 md:pt-12 md:pb-12">
+      <section className="w-full max-w-7xl mx-auto box-border px-4 sm:px-6 pt-6 pb-8 md:pt-12 md:pb-12">
         {/* Breadcrumb */}
         <nav
           className="mb-6 flex items-center gap-2 text-[10px] font-mono font-bold uppercase tracking-widest text-muted-foreground"
@@ -237,9 +237,9 @@ function ProductDetailPage() {
         </nav>
 
         {/* Product Row – Image | Info (full width, aligned with header/footer) */}
-        <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-start">
+        <div className="grid w-full max-w-full min-w-0 lg:grid-cols-2 gap-8 lg:gap-12 items-start">
           {/* Left Column – Image Gallery */}
-          <div className="space-y-3 lg:sticky lg:top-32">
+          <div className="w-full max-w-full min-w-0 space-y-3 lg:sticky lg:top-32">
             {/* Main Image */}
             <div
               className="relative bg-white border border-border rounded-sm overflow-hidden h-[280px] sm:h-[360px] lg:h-[480px] cursor-pointer"
@@ -288,18 +288,18 @@ function ProductDetailPage() {
 
             {/* Thumbnails abaixo da imagem principal */}
             {productImages.length > 1 && (
-              <div className="relative flex items-center gap-2">
+              <div className="relative flex w-full max-w-full min-w-0 items-center gap-2">
                 <button
                   type="button"
                   onClick={() => thumbnailTrackRef.current?.scrollBy({ left: -220, behavior: "smooth" })}
-                  className="shrink-0 bg-white border border-border text-navy w-9 h-9 rounded-full flex items-center justify-center hover:border-primary transition-colors"
+                  className="hidden shrink-0 basis-9 bg-white border border-border text-navy w-9 h-9 rounded-full sm:flex items-center justify-center hover:border-primary transition-colors"
                   aria-label="Ver thumbnails anteriores"
                 >
                   <ChevronLeft className="size-4" />
                 </button>
                 <div
                   ref={thumbnailTrackRef}
-                  className="flex gap-2 overflow-x-auto pb-2 no-scrollbar flex-1 scroll-smooth touch-pan-x"
+                  className="grid min-w-0 flex-1 grid-cols-3 gap-2 pb-2 sm:flex sm:overflow-x-auto sm:no-scrollbar sm:scroll-smooth sm:touch-pan-x"
                 >
                   {productImages.map((img, idx) => (
                     <button
@@ -307,7 +307,7 @@ function ProductDetailPage() {
                       type="button"
                       onClick={() => setSelectedImage(idx)}
                       aria-label={`Selecionar imagem ${idx + 1}`}
-                      className={`shrink-0 aspect-[4/3] w-24 overflow-hidden rounded-sm border-2 transition-all bg-white ${
+                      className={`min-w-0 aspect-[4/3] w-full overflow-hidden rounded-sm border-2 transition-all bg-white sm:w-24 sm:shrink-0 ${
                         selectedImage === idx
                           ? "border-primary bg-primary/10"
                           : "border-transparent hover:border-primary/50"
@@ -324,7 +324,7 @@ function ProductDetailPage() {
                 <button
                   type="button"
                   onClick={() => thumbnailTrackRef.current?.scrollBy({ left: 220, behavior: "smooth" })}
-                  className="shrink-0 bg-white border border-border text-navy w-9 h-9 rounded-full flex items-center justify-center hover:border-primary transition-colors"
+                  className="hidden shrink-0 basis-9 bg-white border border-border text-navy w-9 h-9 rounded-full sm:flex items-center justify-center hover:border-primary transition-colors"
                   aria-label="Ver próximas thumbnails"
                 >
                   <ChevronRight className="size-4" />
@@ -391,7 +391,7 @@ function ProductDetailPage() {
           </div>
 
           {/* Right Column – Product Info */}
-          <div className="space-y-6">
+          <div className="w-full max-w-full min-w-0 space-y-6">
             {/* SKU & Category */}
             <div className="flex flex-wrap items-center gap-3">
               <span className="font-mono text-[10px] font-bold text-primary">SKU: {sku}</span>
@@ -449,10 +449,10 @@ function ProductDetailPage() {
 
             {/* Call to Action Buttons */}
             <div className="flex flex-col gap-4 pt-2">
-              <Link to="/contato">
+              <Link to="/contato" className="block w-full max-w-full min-w-0">
                 <Button
                   id={`btn-solicitar-cotacao-${sku}`}
-                  className="w-full flex-1 bg-primary text-white py-6 text-sm font-bold uppercase tracking-widest hover:bg-navy transition-all"
+                  className="w-full max-w-full min-w-0 flex-1 bg-primary text-white py-6 text-sm font-bold uppercase tracking-widest hover:bg-navy transition-all"
                 >
                   Solicitar Cotação
                 </Button>
