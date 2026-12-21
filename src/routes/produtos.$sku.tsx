@@ -381,7 +381,7 @@ function ProductDetailPage() {
                 {/* Botão fechar – topo direito da tela */}
                 <button
                   onClick={() => setZoomedImage(null)}
-                  className="absolute top-4 right-4 z-[1000001] bg-white/20 text-white hover:bg-white/30 rounded-full w-12 h-12 flex items-center justify-center backdrop-blur-sm transition-all"
+                  className="absolute top-4 right-4 z-[1000001] bg-white/20 text-white hover:bg-white/30 rounded-full w-12 h-12 max-md:!w-12 max-md:!h-12 max-md:!min-h-12 flex items-center justify-center backdrop-blur-sm transition-all"
                   aria-label="Fechar zoom"
                 >
                   <span className="text-[28px] leading-none font-light">×</span>
@@ -395,7 +395,7 @@ function ProductDetailPage() {
                       prev === 0 ? productImages.length - 1 : prev - 1,
                     );
                   }}
-                  className="absolute left-4 top-1/2 -translate-y-1/2 z-[1000000] bg-white/20 text-white hover:bg-white/40 rounded-full w-12 h-12 flex items-center justify-center backdrop-blur-sm transition-all opacity-100"
+                  className="absolute left-4 top-1/2 -translate-y-1/2 z-[1000000] bg-white/20 text-white hover:bg-white/40 rounded-full w-12 h-12 max-md:!w-12 max-md:!h-12 max-md:!min-h-12 flex items-center justify-center backdrop-blur-sm transition-all opacity-100"
                   aria-label="Imagem anterior"
                 >
                   <ChevronLeft className="size-5" />
@@ -409,7 +409,7 @@ function ProductDetailPage() {
                       prev === productImages.length - 1 ? 0 : prev + 1,
                     );
                   }}
-                  className="absolute right-4 top-1/2 -translate-y-1/2 z-[1000000] bg-white/20 text-white hover:bg-white/40 rounded-full w-12 h-12 flex items-center justify-center backdrop-blur-sm transition-all opacity-100"
+                  className="absolute right-4 top-1/2 -translate-y-1/2 z-[1000000] bg-white/20 text-white hover:bg-white/40 rounded-full w-12 h-12 max-md:!w-12 max-md:!h-12 max-md:!min-h-12 flex items-center justify-center backdrop-blur-sm transition-all opacity-100"
                   aria-label="Próxima imagem"
                 >
                   <ChevronRight className="size-5" />
