@@ -1,5 +1,5 @@
 import { createFileRoute, Link, redirect } from "@tanstack/react-router";
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect, useRef, type PointerEvent } from "react";
 import { ChevronLeft, ChevronRight, Shield, ArrowUpRight, ExternalLink } from "lucide-react";
 import { products } from "@/lib/products";
 import { getProductDetail } from "@/lib/productDetails";
@@ -170,6 +170,7 @@ function ProductDetailPage() {
   const [selectedImage, setSelectedImage] = useState(0);
   const [zoomedImage, setZoomedImage] = useState<string | null>(null);
   const thumbnailTrackRef = useRef<HTMLDivElement>(null);
+  const zoomPointerStartRef = useRef<{ x: number; y: number } | null>(null);
 
   useEffect(() => {
     setSelectedImage(0);
@@ -216,6 +217,45 @@ function ProductDetailPage() {
     (catalog
       ? `${catalog.category === "pabx" ? "PABX-IP" : "Firewall"} · ${catalog.format}`
       : "Produto");
+
+  const handleZoomPointerDown = (event: PointerEvent<HTMLDivElement>) => {
+    if (event.pointerType !== "touch" || !window.matchMedia("(max-width: 768px)").matches) {
+      return;
+    }
+
+    zoomPointerStartRef.current = { x: event.clientX, y: event.clientY };
+    event.currentTarget.setPointerCapture(event.pointerId);
+  };
+
+  const handleZoomPointerUp = (event: PointerEvent<HTMLDivElement>) => {
+    const start = zoomPointerStartRef.current;
+    zoomPointerStartRef.current = null;
+
+    if (
+      !start ||
+      event.pointerType !== "touch" ||
+      !window.matchMedia("(max-width: 768px)").matches
+    ) {
+      return;
+    }
+
+    const deltaX = event.clientX - start.x;
+    const deltaY = event.clientY - start.y;
+
+    if (Math.abs(deltaX) < 50 || Math.abs(deltaX) <= Math.abs(deltaY)) {
+      return;
+    }
+
+    setSelectedImage((prev) =>
+      deltaX < 0
+        ? prev === productImages.length - 1
+          ? 0
+          : prev + 1
+        : prev === 0
+          ? productImages.length - 1
+          : prev - 1,
+    );
+  };
 
   return (
     <>
@@ -379,6 +419,11 @@ function ProductDetailPage() {
                 <div
                   className="relative max-w-full max-h-[85vh] flex items-center justify-center"
                   onClick={(e) => e.stopPropagation()}
+                  onPointerDown={handleZoomPointerDown}
+                  onPointerUp={handleZoomPointerUp}
+                  onPointerCancel={() => {
+                    zoomPointerStartRef.current = null;
+                  }}
                 >
                   <img
                     src={productImages[selectedImage]}
