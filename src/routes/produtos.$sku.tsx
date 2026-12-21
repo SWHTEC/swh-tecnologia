@@ -282,7 +282,7 @@ function ProductDetailPage() {
           <div className="w-full max-w-full min-w-0 space-y-3 lg:sticky lg:top-32">
             {/* Main Image */}
             <div
-              className="relative bg-white border border-border rounded-sm overflow-hidden h-[280px] sm:h-[360px] lg:h-[480px] cursor-pointer"
+              className="relative aspect-[4/3] h-auto bg-white border border-border rounded-sm overflow-hidden cursor-pointer sm:aspect-auto sm:h-[360px] lg:h-[480px]"
               onClick={() => setZoomedImage(productImages[selectedImage])}
             >
               <img
@@ -305,7 +305,7 @@ function ProductDetailPage() {
                         prev === 0 ? productImages.length - 1 : prev - 1,
                       );
                     }}
-                    className="absolute left-2 top-1/2 -translate-y-1/2 z-20 bg-white/90 text-navy w-10 h-10 rounded-full flex items-center justify-center hover:bg-white transition-colors shadow-sm"
+                    className="absolute left-2 top-1/2 -translate-y-1/2 z-20 bg-white/90 text-navy w-10 h-10 max-md:!w-10 max-md:!h-10 max-md:!min-h-10 rounded-full flex items-center justify-center hover:bg-white transition-colors shadow-sm"
                     aria-label="Imagem anterior"
                   >
                     <ChevronLeft className="size-5" />
@@ -317,7 +317,7 @@ function ProductDetailPage() {
                         prev === productImages.length - 1 ? 0 : prev + 1,
                       );
                     }}
-                    className="absolute right-2 top-1/2 -translate-y-1/2 z-20 bg-white/90 text-navy w-10 h-10 rounded-full flex items-center justify-center hover:bg-white transition-colors shadow-sm"
+                    className="absolute right-2 top-1/2 -translate-y-1/2 z-20 bg-white/90 text-navy w-10 h-10 max-md:!w-10 max-md:!h-10 max-md:!min-h-10 rounded-full flex items-center justify-center hover:bg-white transition-colors shadow-sm"
                     aria-label="Próxima imagem"
                   >
                     <ChevronRight className="size-5" />
